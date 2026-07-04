@@ -1,0 +1,11 @@
+drug_name,food_name,molecular_weight,nutrient_overlap,shared_enzyme,interaction
+Statin,Grapefruit,250,0.9,1,1
+Statin,Orange,250,0.1,0,0
+Warfarin,Spinach,310,0.8,1,1
+Warfarin,Broccoli,310,0.3,0,0
+Antibiotic,Milk,180,0.7,1,1
+Antibiotic,Water,180,0.1,0,0
+Painkiller,Alcohol,200,0.9,1,1
+Painkiller,Bread,200,0.2,0,0
+Antacid,Citrus,220,0.8,1,1
+Antacid,Rice,220,0.3,0,0

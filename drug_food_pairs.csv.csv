@@ -1,0 +1,1015 @@
+drug,food,reason,alternative
+Allergy medicine,High-fat food,Slows medicine absorption,"Eat light, low-fat meals"
+Asthma inhaler,Chocolate,Contains caffeine and tyramine; may trigger side effects,Eat in small amounts or skip
+Iron supplement,High-fat food,Slows medicine absorption,"Eat light, low-fat meals"
+Anxiety medicine,Grapefruit,Blocks CYP3A4 enzyme and changes medicine levels,Eat oranges or apples instead
+Liver medicine,Tea,Tannins reduce absorption of iron and other drugs,Drink tea 1 hr after medicine
+Stomach medicine,Salt,Too much salt increases blood pressure or kidney load,Use herbs or lemon for flavor
+Antibiotic,Milk,Calcium reduces absorption of some medicines,Drink milk 2 hrs after medicine
+Migraine medicine,Cheese,Contains tyramine; may raise blood pressure with some drugs,Use fresh cheese in moderation
+Fever medicine,Soy,May reduce absorption of thyroid and hormone medicines,Eat soy few hours after medicine
+Iron supplement,High-fat food,Slows medicine absorption,"Eat light, low-fat meals"
+Antiviral,Milk,Calcium reduces absorption of some medicines,Drink milk 2 hrs after medicine
+Antibiotic,Garlic,May thin blood too much with blood thinners,Use small amounts only
+Allergy medicine,Caffeine,May increase heart rate or anxiety with medicines,Limit coffee; drink water or herbal tea
+Blood pressure medicine,Red wine,Contains alcohol and histamine; risky with many medicines,Use non-alcoholic drinks
+TB medicine,Caffeine,May increase heart rate or anxiety with medicines,Limit coffee; drink water or herbal tea
+Heart medicine,Spinach,Vitamin K affects blood thinner effect,Try carrots or beans instead
+Calcium tablet,Pickles,High salt and vinegar may irritate stomach or kidneys,Use fresh salad instead
+Blood thinner,Garlic,May thin blood too much with blood thinners,Use small amounts only
+Liver medicine,Soy,May reduce absorption of thyroid and hormone medicines,Eat soy few hours after medicine
+Kidney medicine,Alcohol,Can increase drowsiness or damage liver with medicines,Avoid alcohol; drink water instead
+Antiviral,Salt,Too much salt increases blood pressure or kidney load,Use herbs or lemon for flavor
+Cholesterol medicine,Chocolate,Contains caffeine and tyramine; may trigger side effects,Eat in small amounts or skip
+Cough syrup,Milk,Calcium reduces absorption of some medicines,Drink milk 2 hrs after medicine
+Cold medicine,Salt,Too much salt increases blood pressure or kidney load,Use herbs or lemon for flavor
+Ulcer medicine,Milk,Calcium reduces absorption of some medicines,Drink milk 2 hrs after medicine
+Heart medicine,Caffeine,May increase heart rate or anxiety with medicines,Limit coffee; drink water or herbal tea
+Allergy medicine,Caffeine,May increase heart rate or anxiety with medicines,Limit coffee; drink water or herbal tea
+Fever medicine,Fried food,High fat slows absorption and strains liver,Use boiled or grilled foods
+Ulcer medicine,Green tea,Affects blood thinner action due to vitamin K,Use herbal tea instead
+Anxiety medicine,Green tea,Affects blood thinner action due to vitamin K,Use herbal tea instead
+Antidepressant,High-fat food,Slows medicine absorption,"Eat light, low-fat meals"
+Thyroid medicine,Garlic,May thin blood too much with blood thinners,Use small amounts only
+Cough syrup,Spinach,Vitamin K affects blood thinner effect,Try carrots or beans instead
+Antibiotic,Milk,Calcium reduces absorption of some medicines,Drink milk 2 hrs after medicine
+Thyroid medicine,Citrus fruit,Affects drug metabolism enzymes,Choose non-citrus fruits
+Cold medicine,Banana,High potassium may affect heart/kidney drugs,Try apple or pear instead
+Iron supplement,Green tea,Affects blood thinner action due to vitamin K,Use herbal tea instead
+Kidney medicine,Tea,Tannins reduce absorption of iron and other drugs,Drink tea 1 hr after medicine
+Diabetes medicine,Garlic,May thin blood too much with blood thinners,Use small amounts only
+Calcium tablet,Citrus fruit,Affects drug metabolism enzymes,Choose non-citrus fruits
+Blood pressure medicine,Pickles,High salt and vinegar may irritate stomach or kidneys,Use fresh salad instead
+Kidney medicine,Caffeine,May increase heart rate or anxiety with medicines,Limit coffee; drink water or herbal tea
+Sleep medicine,Soy,May reduce absorption of thyroid and hormone medicines,Eat soy few hours after medicine
+Diabetes medicine,Chocolate,Contains caffeine and tyramine; may trigger side effects,Eat in small amounts or skip
+Sleep medicine,Green tea,Affects blood thinner action due to vitamin K,Use herbal tea instead
+Migraine medicine,Garlic,May thin blood too much with blood thinners,Use small amounts only
+Vitamin supplement,Red wine,Contains alcohol and histamine; risky with many medicines,Use non-alcoholic drinks
+Anxiety medicine,Onion,Can increase stomach irritation with ulcer medicines,Use in moderation
+Cholesterol medicine,Alcohol,Can increase drowsiness or damage liver with medicines,Avoid alcohol; drink water instead
+Cold medicine,Soy,May reduce absorption of thyroid and hormone medicines,Eat soy few hours after medicine
+Hormone tablet,Salt,Too much salt increases blood pressure or kidney load,Use herbs or lemon for flavor
+Anxiety medicine,Milk,Calcium reduces absorption of some medicines,Drink milk 2 hrs after medicine
+Stomach medicine,Cheese,Contains tyramine; may raise blood pressure with some drugs,Use fresh cheese in moderation
+Asthma inhaler,Banana,High potassium may affect heart/kidney drugs,Try apple or pear instead
+Antidepressant,Caffeine,May increase heart rate or anxiety with medicines,Limit coffee; drink water or herbal tea
+Sleep medicine,Caffeine,May increase heart rate or anxiety with medicines,Limit coffee; drink water or herbal tea
+Cholesterol medicine,Red wine,Contains alcohol and histamine; risky with many medicines,Use non-alcoholic drinks
+TB medicine,Coffee,Caffeine may raise BP and cause jitteriness,Limit to 1 cup or switch to decaf
+Sleep medicine,Fried food,High fat slows absorption and strains liver,Use boiled or grilled foods
+Cold medicine,Chocolate,Contains caffeine and tyramine; may trigger side effects,Eat in small amounts or skip
+Painkiller,Green tea,Affects blood thinner action due to vitamin K,Use herbal tea instead
+Anxiety medicine,Soy,May reduce absorption of thyroid and hormone medicines,Eat soy few hours after medicine
+Kidney medicine,Cheese,Contains tyramine; may raise blood pressure with some drugs,Use fresh cheese in moderation
+Blood thinner,Tea,Tannins reduce absorption of iron and other drugs,Drink tea 1 hr after medicine
+Stomach medicine,High-fat food,Slows medicine absorption,"Eat light, low-fat meals"
+Hormone tablet,Garlic,May thin blood too much with blood thinners,Use small amounts only
+Blood pressure medicine,Pickles,High salt and vinegar may irritate stomach or kidneys,Use fresh salad instead
+Thyroid medicine,Alcohol,Can increase drowsiness or damage liver with medicines,Avoid alcohol; drink water instead
+Cough syrup,Cheese,Contains tyramine; may raise blood pressure with some drugs,Use fresh cheese in moderation
+Antifungal,Soy,May reduce absorption of thyroid and hormone medicines,Eat soy few hours after medicine
+Blood pressure medicine,Onion,Can increase stomach irritation with ulcer medicines,Use in moderation
+Asthma inhaler,Chocolate,Contains caffeine and tyramine; may trigger side effects,Eat in small amounts or skip
+Calcium tablet,Citrus fruit,Affects drug metabolism enzymes,Choose non-citrus fruits
+Arthritis medicine,Spinach,Vitamin K affects blood thinner effect,Try carrots or beans instead
+Cholesterol medicine,Coffee,Caffeine may raise BP and cause jitteriness,Limit to 1 cup or switch to decaf
+Ulcer medicine,Red wine,Contains alcohol and histamine; risky with many medicines,Use non-alcoholic drinks
+Cold medicine,Salt,Too much salt increases blood pressure or kidney load,Use herbs or lemon for flavor
+Cholesterol medicine,Garlic,May thin blood too much with blood thinners,Use small amounts only
+Blood pressure medicine,Cheese,Contains tyramine; may raise blood pressure with some drugs,Use fresh cheese in moderation
+Ulcer medicine,Milk,Calcium reduces absorption of some medicines,Drink milk 2 hrs after medicine
+Cough syrup,Coffee,Caffeine may raise BP and cause jitteriness,Limit to 1 cup or switch to decaf
+Heart medicine,Spinach,Vitamin K affects blood thinner effect,Try carrots or beans instead
+Antiviral,Alcohol,Can increase drowsiness or damage liver with medicines,Avoid alcohol; drink water instead
+Asthma inhaler,Salt,Too much salt increases blood pressure or kidney load,Use herbs or lemon for flavor
+Antiviral,Red wine,Contains alcohol and histamine; risky with many medicines,Use non-alcoholic drinks
+Blood pressure medicine,Caffeine,May increase heart rate or anxiety with medicines,Limit coffee; drink water or herbal tea
+Asthma inhaler,Onion,Can increase stomach irritation with ulcer medicines,Use in moderation
+Blood pressure medicine,Soy,May reduce absorption of thyroid and hormone medicines,Eat soy few hours after medicine
+Calcium tablet,Chocolate,Contains caffeine and tyramine; may trigger side effects,Eat in small amounts or skip
+Iron supplement,Garlic,May thin blood too much with blood thinners,Use small amounts only
+Blood pressure medicine,Salt,Too much salt increases blood pressure or kidney load,Use herbs or lemon for flavor
+Antacid,Red wine,Contains alcohol and histamine; risky with many medicines,Use non-alcoholic drinks
+Blood pressure medicine,Caffeine,May increase heart rate or anxiety with medicines,Limit coffee; drink water or herbal tea
+Diabetes medicine,Garlic,May thin blood too much with blood thinners,Use small amounts only
+Blood pressure medicine,Alcohol,Can increase drowsiness or damage liver with medicines,Avoid alcohol; drink water instead
+Blood thinner,Onion,Can increase stomach irritation with ulcer medicines,Use in moderation
+Thyroid medicine,Spinach,Vitamin K affects blood thinner effect,Try carrots or beans instead
+Liver medicine,Soy,May reduce absorption of thyroid and hormone medicines,Eat soy few hours after medicine
+Antiviral,Citrus fruit,Affects drug metabolism enzymes,Choose non-citrus fruits
+Antacid,Coffee,Caffeine may raise BP and cause jitteriness,Limit to 1 cup or switch to decaf
+Thyroid medicine,Coffee,Caffeine may raise BP and cause jitteriness,Limit to 1 cup or switch to decaf
+Sleep medicine,Fried food,High fat slows absorption and strains liver,Use boiled or grilled foods
+Migraine medicine,Caffeine,May increase heart rate or anxiety with medicines,Limit coffee; drink water or herbal tea
+Arthritis medicine,Soy,May reduce absorption of thyroid and hormone medicines,Eat soy few hours after medicine
+Ulcer medicine,Banana,High potassium may affect heart/kidney drugs,Try apple or pear instead
+Cold medicine,High-fat food,Slows medicine absorption,"Eat light, low-fat meals"
+Antiviral,Fried food,High fat slows absorption and strains liver,Use boiled or grilled foods
+Cholesterol medicine,Spinach,Vitamin K affects blood thinner effect,Try carrots or beans instead
+TB medicine,High-fat food,Slows medicine absorption,"Eat light, low-fat meals"
+Arthritis medicine,Chocolate,Contains caffeine and tyramine; may trigger side effects,Eat in small amounts or skip
+Blood pressure medicine,Coffee,Caffeine may raise BP and cause jitteriness,Limit to 1 cup or switch to decaf
+Painkiller,Caffeine,May increase heart rate or anxiety with medicines,Limit coffee; drink water or herbal tea
+Sleep medicine,Salt,Too much salt increases blood pressure or kidney load,Use herbs or lemon for flavor
+Cold medicine,Salt,Too much salt increases blood pressure or kidney load,Use herbs or lemon for flavor
+Arthritis medicine,Garlic,May thin blood too much with blood thinners,Use small amounts only
+Calcium tablet,Milk,Calcium reduces absorption of some medicines,Drink milk 2 hrs after medicine
+Arthritis medicine,Tea,Tannins reduce absorption of iron and other drugs,Drink tea 1 hr after medicine
+Stomach medicine,Tea,Tannins reduce absorption of iron and other drugs,Drink tea 1 hr after medicine
+Fever medicine,Onion,Can increase stomach irritation with ulcer medicines,Use in moderation
+Arthritis medicine,Pickles,High salt and vinegar may irritate stomach or kidneys,Use fresh salad instead
+Asthma inhaler,Onion,Can increase stomach irritation with ulcer medicines,Use in moderation
+TB medicine,Alcohol,Can increase drowsiness or damage liver with medicines,Avoid alcohol; drink water instead
+Ulcer medicine,Milk,Calcium reduces absorption of some medicines,Drink milk 2 hrs after medicine
+Fever medicine,Alcohol,Can increase drowsiness or damage liver with medicines,Avoid alcohol; drink water instead
+Stomach medicine,Alcohol,Can increase drowsiness or damage liver with medicines,Avoid alcohol; drink water instead
+Sleep medicine,Green tea,Affects blood thinner action due to vitamin K,Use herbal tea instead
+Calcium tablet,Onion,Can increase stomach irritation with ulcer medicines,Use in moderation
+Cough syrup,Fried food,High fat slows absorption and strains liver,Use boiled or grilled foods
+Ulcer medicine,Milk,Calcium reduces absorption of some medicines,Drink milk 2 hrs after medicine
+Fever medicine,Garlic,May thin blood too much with blood thinners,Use small amounts only
+Cold medicine,Caffeine,May increase heart rate or anxiety with medicines,Limit coffee; drink water or herbal tea
+Kidney medicine,Caffeine,May increase heart rate or anxiety with medicines,Limit coffee; drink water or herbal tea
+Painkiller,Tea,Tannins reduce absorption of iron and other drugs,Drink tea 1 hr after medicine
+Antibiotic,High-fat food,Slows medicine absorption,"Eat light, low-fat meals"
+Anxiety medicine,Onion,Can increase stomach irritation with ulcer medicines,Use in moderation
+Fever medicine,Cheese,Contains tyramine; may raise blood pressure with some drugs,Use fresh cheese in moderation
+Vitamin supplement,Garlic,May thin blood too much with blood thinners,Use small amounts only
+Allergy medicine,Fried food,High fat slows absorption and strains liver,Use boiled or grilled foods
+Antiviral,Tea,Tannins reduce absorption of iron and other drugs,Drink tea 1 hr after medicine
+Sleep medicine,Onion,Can increase stomach irritation with ulcer medicines,Use in moderation
+Stomach medicine,High-fat food,Slows medicine absorption,"Eat light, low-fat meals"
+Liver medicine,Garlic,May thin blood too much with blood thinners,Use small amounts only
+Allergy medicine,Garlic,May thin blood too much with blood thinners,Use small amounts only
+Antifungal,Chocolate,Contains caffeine and tyramine; may trigger side effects,Eat in small amounts or skip
+Blood thinner,High-fat food,Slows medicine absorption,"Eat light, low-fat meals"
+Stomach medicine,Citrus fruit,Affects drug metabolism enzymes,Choose non-citrus fruits
+Ulcer medicine,Coffee,Caffeine may raise BP and cause jitteriness,Limit to 1 cup or switch to decaf
+Anxiety medicine,Fried food,High fat slows absorption and strains liver,Use boiled or grilled foods
+Vitamin supplement,Alcohol,Can increase drowsiness or damage liver with medicines,Avoid alcohol; drink water instead
+Anxiety medicine,Alcohol,Can increase drowsiness or damage liver with medicines,Avoid alcohol; drink water instead
+Arthritis medicine,Alcohol,Can increase drowsiness or damage liver with medicines,Avoid alcohol; drink water instead
+Arthritis medicine,Alcohol,Can increase drowsiness or damage liver with medicines,Avoid alcohol; drink water instead
+Asthma inhaler,Grapefruit,Blocks CYP3A4 enzyme and changes medicine levels,Eat oranges or apples instead
+Vitamin supplement,Banana,High potassium may affect heart/kidney drugs,Try apple or pear instead
+Blood thinner,Fried food,High fat slows absorption and strains liver,Use boiled or grilled foods
+Antifungal,Fried food,High fat slows absorption and strains liver,Use boiled or grilled foods
+Cholesterol medicine,Grapefruit,Blocks CYP3A4 enzyme and changes medicine levels,Eat oranges or apples instead
+Sleep medicine,Chocolate,Contains caffeine and tyramine; may trigger side effects,Eat in small amounts or skip
+Iron supplement,Banana,High potassium may affect heart/kidney drugs,Try apple or pear instead
+Antibiotic,Cheese,Contains tyramine; may raise blood pressure with some drugs,Use fresh cheese in moderation
+Blood pressure medicine,Milk,Calcium reduces absorption of some medicines,Drink milk 2 hrs after medicine
+Kidney medicine,High-fat food,Slows medicine absorption,"Eat light, low-fat meals"
+Vitamin supplement,Garlic,May thin blood too much with blood thinners,Use small amounts only
+Liver medicine,Caffeine,May increase heart rate or anxiety with medicines,Limit coffee; drink water or herbal tea
+TB medicine,Green tea,Affects blood thinner action due to vitamin K,Use herbal tea instead
+Antifungal,Cheese,Contains tyramine; may raise blood pressure with some drugs,Use fresh cheese in moderation
+Calcium tablet,High-fat food,Slows medicine absorption,"Eat light, low-fat meals"
+Sleep medicine,Banana,High potassium may affect heart/kidney drugs,Try apple or pear instead
+Vitamin supplement,Green tea,Affects blood thinner action due to vitamin K,Use herbal tea instead
+Cough syrup,Chocolate,Contains caffeine and tyramine; may trigger side effects,Eat in small amounts or skip
+Antiviral,Caffeine,May increase heart rate or anxiety with medicines,Limit coffee; drink water or herbal tea
+Hormone tablet,Citrus fruit,Affects drug metabolism enzymes,Choose non-citrus fruits
+Blood thinner,Spinach,Vitamin K affects blood thinner effect,Try carrots or beans instead
+Diabetes medicine,Banana,High potassium may affect heart/kidney drugs,Try apple or pear instead
+Arthritis medicine,Cheese,Contains tyramine; may raise blood pressure with some drugs,Use fresh cheese in moderation
+Anxiety medicine,Milk,Calcium reduces absorption of some medicines,Drink milk 2 hrs after medicine
+Iron supplement,Garlic,May thin blood too much with blood thinners,Use small amounts only
+Stomach medicine,Fried food,High fat slows absorption and strains liver,Use boiled or grilled foods
+Diabetes medicine,Banana,High potassium may affect heart/kidney drugs,Try apple or pear instead
+Ulcer medicine,Pickles,High salt and vinegar may irritate stomach or kidneys,Use fresh salad instead
+Blood thinner,Banana,High potassium may affect heart/kidney drugs,Try apple or pear instead
+Cholesterol medicine,Green tea,Affects blood thinner action due to vitamin K,Use herbal tea instead
+Heart medicine,Citrus fruit,Affects drug metabolism enzymes,Choose non-citrus fruits
+Hormone tablet,Milk,Calcium reduces absorption of some medicines,Drink milk 2 hrs after medicine
+Antacid,Cheese,Contains tyramine; may raise blood pressure with some drugs,Use fresh cheese in moderation
+Cold medicine,Citrus fruit,Affects drug metabolism enzymes,Choose non-citrus fruits
+Antifungal,Green tea,Affects blood thinner action due to vitamin K,Use herbal tea instead
+Arthritis medicine,Soy,May reduce absorption of thyroid and hormone medicines,Eat soy few hours after medicine
+TB medicine,Green tea,Affects blood thinner action due to vitamin K,Use herbal tea instead
+Allergy medicine,Soy,May reduce absorption of thyroid and hormone medicines,Eat soy few hours after medicine
+Ulcer medicine,Red wine,Contains alcohol and histamine; risky with many medicines,Use non-alcoholic drinks
+TB medicine,Chocolate,Contains caffeine and tyramine; may trigger side effects,Eat in small amounts or skip
+Antiviral,Alcohol,Can increase drowsiness or damage liver with medicines,Avoid alcohol; drink water instead
+Antacid,High-fat food,Slows medicine absorption,"Eat light, low-fat meals"
+Kidney medicine,Grapefruit,Blocks CYP3A4 enzyme and changes medicine levels,Eat oranges or apples instead
+Anxiety medicine,Soy,May reduce absorption of thyroid and hormone medicines,Eat soy few hours after medicine
+Calcium tablet,Cheese,Contains tyramine; may raise blood pressure with some drugs,Use fresh cheese in moderation
+Blood thinner,Onion,Can increase stomach irritation with ulcer medicines,Use in moderation
+Sleep medicine,Grapefruit,Blocks CYP3A4 enzyme and changes medicine levels,Eat oranges or apples instead
+Allergy medicine,Milk,Calcium reduces absorption of some medicines,Drink milk 2 hrs after medicine
+Antacid,Caffeine,May increase heart rate or anxiety with medicines,Limit coffee; drink water or herbal tea
+Painkiller,Milk,Calcium reduces absorption of some medicines,Drink milk 2 hrs after medicine
+TB medicine,Cheese,Contains tyramine; may raise blood pressure with some drugs,Use fresh cheese in moderation
+Vitamin supplement,Chocolate,Contains caffeine and tyramine; may trigger side effects,Eat in small amounts or skip
+Antidepressant,Cheese,Contains tyramine; may raise blood pressure with some drugs,Use fresh cheese in moderation
+Liver medicine,Spinach,Vitamin K affects blood thinner effect,Try carrots or beans instead
+Antidepressant,Pickles,High salt and vinegar may irritate stomach or kidneys,Use fresh salad instead
+Antacid,Garlic,May thin blood too much with blood thinners,Use small amounts only
+Antacid,Tea,Tannins reduce absorption of iron and other drugs,Drink tea 1 hr after medicine
+Thyroid medicine,Salt,Too much salt increases blood pressure or kidney load,Use herbs or lemon for flavor
+Stomach medicine,Milk,Calcium reduces absorption of some medicines,Drink milk 2 hrs after medicine
+Antifungal,Onion,Can increase stomach irritation with ulcer medicines,Use in moderation
+Painkiller,Grapefruit,Blocks CYP3A4 enzyme and changes medicine levels,Eat oranges or apples instead
+Arthritis medicine,Green tea,Affects blood thinner action due to vitamin K,Use herbal tea instead
+Antibiotic,Coffee,Caffeine may raise BP and cause jitteriness,Limit to 1 cup or switch to decaf
+Cholesterol medicine,High-fat food,Slows medicine absorption,"Eat light, low-fat meals"
+Antifungal,Alcohol,Can increase drowsiness or damage liver with medicines,Avoid alcohol; drink water instead
+Sleep medicine,Salt,Too much salt increases blood pressure or kidney load,Use herbs or lemon for flavor
+Cough syrup,Tea,Tannins reduce absorption of iron and other drugs,Drink tea 1 hr after medicine
+Calcium tablet,Banana,High potassium may affect heart/kidney drugs,Try apple or pear instead
+Stomach medicine,Banana,High potassium may affect heart/kidney drugs,Try apple or pear instead
+Asthma inhaler,Milk,Calcium reduces absorption of some medicines,Drink milk 2 hrs after medicine
+Thyroid medicine,Salt,Too much salt increases blood pressure or kidney load,Use herbs or lemon for flavor
+Fever medicine,High-fat food,Slows medicine absorption,"Eat light, low-fat meals"
+Cold medicine,Red wine,Contains alcohol and histamine; risky with many medicines,Use non-alcoholic drinks
+Ulcer medicine,Citrus fruit,Affects drug metabolism enzymes,Choose non-citrus fruits
+Antibiotic,Pickles,High salt and vinegar may irritate stomach or kidneys,Use fresh salad instead
+Ulcer medicine,Tea,Tannins reduce absorption of iron and other drugs,Drink tea 1 hr after medicine
+Asthma inhaler,Cheese,Contains tyramine; may raise blood pressure with some drugs,Use fresh cheese in moderation
+Stomach medicine,Pickles,High salt and vinegar may irritate stomach or kidneys,Use fresh salad instead
+Antidepressant,High-fat food,Slows medicine absorption,"Eat light, low-fat meals"
+Asthma inhaler,Soy,May reduce absorption of thyroid and hormone medicines,Eat soy few hours after medicine
+Kidney medicine,Chocolate,Contains caffeine and tyramine; may trigger side effects,Eat in small amounts or skip
+Vitamin supplement,Citrus fruit,Affects drug metabolism enzymes,Choose non-citrus fruits
+Blood thinner,Banana,High potassium may affect heart/kidney drugs,Try apple or pear instead
+Vitamin supplement,High-fat food,Slows medicine absorption,"Eat light, low-fat meals"
+Anxiety medicine,Onion,Can increase stomach irritation with ulcer medicines,Use in moderation
+Antibiotic,Caffeine,May increase heart rate or anxiety with medicines,Limit coffee; drink water or herbal tea
+Stomach medicine,Banana,High potassium may affect heart/kidney drugs,Try apple or pear instead
+Heart medicine,Milk,Calcium reduces absorption of some medicines,Drink milk 2 hrs after medicine
+Sleep medicine,Milk,Calcium reduces absorption of some medicines,Drink milk 2 hrs after medicine
+Cough syrup,Cheese,Contains tyramine; may raise blood pressure with some drugs,Use fresh cheese in moderation
+Antifungal,Banana,High potassium may affect heart/kidney drugs,Try apple or pear instead
+Painkiller,Onion,Can increase stomach irritation with ulcer medicines,Use in moderation
+Antiviral,Soy,May reduce absorption of thyroid and hormone medicines,Eat soy few hours after medicine
+Ulcer medicine,Banana,High potassium may affect heart/kidney drugs,Try apple or pear instead
+Blood pressure medicine,Cheese,Contains tyramine; may raise blood pressure with some drugs,Use fresh cheese in moderation
+Ulcer medicine,Red wine,Contains alcohol and histamine; risky with many medicines,Use non-alcoholic drinks
+Blood pressure medicine,Green tea,Affects blood thinner action due to vitamin K,Use herbal tea instead
+Heart medicine,Green tea,Affects blood thinner action due to vitamin K,Use herbal tea instead
+Antidepressant,Milk,Calcium reduces absorption of some medicines,Drink milk 2 hrs after medicine
+Cough syrup,Banana,High potassium may affect heart/kidney drugs,Try apple or pear instead
+Migraine medicine,Banana,High potassium may affect heart/kidney drugs,Try apple or pear instead
+Cough syrup,Alcohol,Can increase drowsiness or damage liver with medicines,Avoid alcohol; drink water instead
+Blood pressure medicine,Fried food,High fat slows absorption and strains liver,Use boiled or grilled foods
+Stomach medicine,Pickles,High salt and vinegar may irritate stomach or kidneys,Use fresh salad instead
+Ulcer medicine,High-fat food,Slows medicine absorption,"Eat light, low-fat meals"
+Arthritis medicine,Chocolate,Contains caffeine and tyramine; may trigger side effects,Eat in small amounts or skip
+Liver medicine,Alcohol,Can increase drowsiness or damage liver with medicines,Avoid alcohol; drink water instead
+Diabetes medicine,Milk,Calcium reduces absorption of some medicines,Drink milk 2 hrs after medicine
+TB medicine,Cheese,Contains tyramine; may raise blood pressure with some drugs,Use fresh cheese in moderation
+TB medicine,Coffee,Caffeine may raise BP and cause jitteriness,Limit to 1 cup or switch to decaf
+Heart medicine,High-fat food,Slows medicine absorption,"Eat light, low-fat meals"
+Antibiotic,Caffeine,May increase heart rate or anxiety with medicines,Limit coffee; drink water or herbal tea
+Antifungal,Milk,Calcium reduces absorption of some medicines,Drink milk 2 hrs after medicine
+Allergy medicine,Caffeine,May increase heart rate or anxiety with medicines,Limit coffee; drink water or herbal tea
+Vitamin supplement,Onion,Can increase stomach irritation with ulcer medicines,Use in moderation
+Iron supplement,Pickles,High salt and vinegar may irritate stomach or kidneys,Use fresh salad instead
+Cholesterol medicine,High-fat food,Slows medicine absorption,"Eat light, low-fat meals"
+Sleep medicine,Onion,Can increase stomach irritation with ulcer medicines,Use in moderation
+Iron supplement,Banana,High potassium may affect heart/kidney drugs,Try apple or pear instead
+Migraine medicine,Milk,Calcium reduces absorption of some medicines,Drink milk 2 hrs after medicine
+Cholesterol medicine,Cheese,Contains tyramine; may raise blood pressure with some drugs,Use fresh cheese in moderation
+Migraine medicine,Alcohol,Can increase drowsiness or damage liver with medicines,Avoid alcohol; drink water instead
+Antibiotic,Garlic,May thin blood too much with blood thinners,Use small amounts only
+Iron supplement,Pickles,High salt and vinegar may irritate stomach or kidneys,Use fresh salad instead
+Liver medicine,Chocolate,Contains caffeine and tyramine; may trigger side effects,Eat in small amounts or skip
+Ulcer medicine,Banana,High potassium may affect heart/kidney drugs,Try apple or pear instead
+Cholesterol medicine,Citrus fruit,Affects drug metabolism enzymes,Choose non-citrus fruits
+Iron supplement,High-fat food,Slows medicine absorption,"Eat light, low-fat meals"
+Kidney medicine,Coffee,Caffeine may raise BP and cause jitteriness,Limit to 1 cup or switch to decaf
+Kidney medicine,Onion,Can increase stomach irritation with ulcer medicines,Use in moderation
+Hormone tablet,Soy,May reduce absorption of thyroid and hormone medicines,Eat soy few hours after medicine
+Ulcer medicine,Spinach,Vitamin K affects blood thinner effect,Try carrots or beans instead
+Ulcer medicine,Green tea,Affects blood thinner action due to vitamin K,Use herbal tea instead
+Antifungal,Caffeine,May increase heart rate or anxiety with medicines,Limit coffee; drink water or herbal tea
+Calcium tablet,Alcohol,Can increase drowsiness or damage liver with medicines,Avoid alcohol; drink water instead
+Vitamin supplement,Onion,Can increase stomach irritation with ulcer medicines,Use in moderation
+Liver medicine,Grapefruit,Blocks CYP3A4 enzyme and changes medicine levels,Eat oranges or apples instead
+Ulcer medicine,Red wine,Contains alcohol and histamine; risky with many medicines,Use non-alcoholic drinks
+Antacid,Cheese,Contains tyramine; may raise blood pressure with some drugs,Use fresh cheese in moderation
+Cold medicine,Soy,May reduce absorption of thyroid and hormone medicines,Eat soy few hours after medicine
+Iron supplement,Grapefruit,Blocks CYP3A4 enzyme and changes medicine levels,Eat oranges or apples instead
+Vitamin supplement,Alcohol,Can increase drowsiness or damage liver with medicines,Avoid alcohol; drink water instead
+Hormone tablet,Tea,Tannins reduce absorption of iron and other drugs,Drink tea 1 hr after medicine
+Hormone tablet,Cheese,Contains tyramine; may raise blood pressure with some drugs,Use fresh cheese in moderation
+Cold medicine,Milk,Calcium reduces absorption of some medicines,Drink milk 2 hrs after medicine
+Diabetes medicine,Salt,Too much salt increases blood pressure or kidney load,Use herbs or lemon for flavor
+Antifungal,High-fat food,Slows medicine absorption,"Eat light, low-fat meals"
+Allergy medicine,Green tea,Affects blood thinner action due to vitamin K,Use herbal tea instead
+Painkiller,Pickles,High salt and vinegar may irritate stomach or kidneys,Use fresh salad instead
+Antibiotic,Milk,Calcium reduces absorption of some medicines,Drink milk 2 hrs after medicine
+Cough syrup,Red wine,Contains alcohol and histamine; risky with many medicines,Use non-alcoholic drinks
+Kidney medicine,Chocolate,Contains caffeine and tyramine; may trigger side effects,Eat in small amounts or skip
+Arthritis medicine,Alcohol,Can increase drowsiness or damage liver with medicines,Avoid alcohol; drink water instead
+Thyroid medicine,Alcohol,Can increase drowsiness or damage liver with medicines,Avoid alcohol; drink water instead
+Allergy medicine,Tea,Tannins reduce absorption of iron and other drugs,Drink tea 1 hr after medicine
+TB medicine,Citrus fruit,Affects drug metabolism enzymes,Choose non-citrus fruits
+Blood pressure medicine,Chocolate,Contains caffeine and tyramine; may trigger side effects,Eat in small amounts or skip
+Antacid,Onion,Can increase stomach irritation with ulcer medicines,Use in moderation
+Kidney medicine,Spinach,Vitamin K affects blood thinner effect,Try carrots or beans instead
+Heart medicine,Alcohol,Can increase drowsiness or damage liver with medicines,Avoid alcohol; drink water instead
+Fever medicine,Onion,Can increase stomach irritation with ulcer medicines,Use in moderation
+Anxiety medicine,Cheese,Contains tyramine; may raise blood pressure with some drugs,Use fresh cheese in moderation
+Fever medicine,Caffeine,May increase heart rate or anxiety with medicines,Limit coffee; drink water or herbal tea
+Liver medicine,Cheese,Contains tyramine; may raise blood pressure with some drugs,Use fresh cheese in moderation
+Allergy medicine,Alcohol,Can increase drowsiness or damage liver with medicines,Avoid alcohol; drink water instead
+Thyroid medicine,Salt,Too much salt increases blood pressure or kidney load,Use herbs or lemon for flavor
+Cold medicine,Tea,Tannins reduce absorption of iron and other drugs,Drink tea 1 hr after medicine
+Antidepressant,Cheese,Contains tyramine; may raise blood pressure with some drugs,Use fresh cheese in moderation
+Asthma inhaler,Pickles,High salt and vinegar may irritate stomach or kidneys,Use fresh salad instead
+Hormone tablet,Grapefruit,Blocks CYP3A4 enzyme and changes medicine levels,Eat oranges or apples instead
+Antacid,Grapefruit,Blocks CYP3A4 enzyme and changes medicine levels,Eat oranges or apples instead
+Antiviral,Salt,Too much salt increases blood pressure or kidney load,Use herbs or lemon for flavor
+Painkiller,Tea,Tannins reduce absorption of iron and other drugs,Drink tea 1 hr after medicine
+Asthma inhaler,Pickles,High salt and vinegar may irritate stomach or kidneys,Use fresh salad instead
+Ulcer medicine,Pickles,High salt and vinegar may irritate stomach or kidneys,Use fresh salad instead
+Diabetes medicine,Coffee,Caffeine may raise BP and cause jitteriness,Limit to 1 cup or switch to decaf
+Antifungal,Spinach,Vitamin K affects blood thinner effect,Try carrots or beans instead
+Antidepressant,Chocolate,Contains caffeine and tyramine; may trigger side effects,Eat in small amounts or skip
+Sleep medicine,Salt,Too much salt increases blood pressure or kidney load,Use herbs or lemon for flavor
+Cholesterol medicine,High-fat food,Slows medicine absorption,"Eat light, low-fat meals"
+TB medicine,Caffeine,May increase heart rate or anxiety with medicines,Limit coffee; drink water or herbal tea
+Migraine medicine,Green tea,Affects blood thinner action due to vitamin K,Use herbal tea instead
+Antidepressant,Soy,May reduce absorption of thyroid and hormone medicines,Eat soy few hours after medicine
+Antidepressant,Banana,High potassium may affect heart/kidney drugs,Try apple or pear instead
+Cough syrup,Chocolate,Contains caffeine and tyramine; may trigger side effects,Eat in small amounts or skip
+Cholesterol medicine,Salt,Too much salt increases blood pressure or kidney load,Use herbs or lemon for flavor
+Kidney medicine,Garlic,May thin blood too much with blood thinners,Use small amounts only
+Antifungal,Onion,Can increase stomach irritation with ulcer medicines,Use in moderation
+Thyroid medicine,Coffee,Caffeine may raise BP and cause jitteriness,Limit to 1 cup or switch to decaf
+Fever medicine,High-fat food,Slows medicine absorption,"Eat light, low-fat meals"
+Cough syrup,Salt,Too much salt increases blood pressure or kidney load,Use herbs or lemon for flavor
+Asthma inhaler,Red wine,Contains alcohol and histamine; risky with many medicines,Use non-alcoholic drinks
+Sleep medicine,Spinach,Vitamin K affects blood thinner effect,Try carrots or beans instead
+Vitamin supplement,Tea,Tannins reduce absorption of iron and other drugs,Drink tea 1 hr after medicine
+Arthritis medicine,Green tea,Affects blood thinner action due to vitamin K,Use herbal tea instead
+Sleep medicine,Green tea,Affects blood thinner action due to vitamin K,Use herbal tea instead
+Diabetes medicine,Onion,Can increase stomach irritation with ulcer medicines,Use in moderation
+Vitamin supplement,Onion,Can increase stomach irritation with ulcer medicines,Use in moderation
+Iron supplement,Alcohol,Can increase drowsiness or damage liver with medicines,Avoid alcohol; drink water instead
+Ulcer medicine,Spinach,Vitamin K affects blood thinner effect,Try carrots or beans instead
+Antifungal,Grapefruit,Blocks CYP3A4 enzyme and changes medicine levels,Eat oranges or apples instead
+Kidney medicine,Coffee,Caffeine may raise BP and cause jitteriness,Limit to 1 cup or switch to decaf
+Heart medicine,Garlic,May thin blood too much with blood thinners,Use small amounts only
+Hormone tablet,Alcohol,Can increase drowsiness or damage liver with medicines,Avoid alcohol; drink water instead
+Anxiety medicine,Salt,Too much salt increases blood pressure or kidney load,Use herbs or lemon for flavor
+Fever medicine,Fried food,High fat slows absorption and strains liver,Use boiled or grilled foods
+Kidney medicine,Onion,Can increase stomach irritation with ulcer medicines,Use in moderation
+Anxiety medicine,Cheese,Contains tyramine; may raise blood pressure with some drugs,Use fresh cheese in moderation
+Antiviral,Coffee,Caffeine may raise BP and cause jitteriness,Limit to 1 cup or switch to decaf
+Iron supplement,Salt,Too much salt increases blood pressure or kidney load,Use herbs or lemon for flavor
+Antidepressant,Soy,May reduce absorption of thyroid and hormone medicines,Eat soy few hours after medicine
+Cold medicine,Milk,Calcium reduces absorption of some medicines,Drink milk 2 hrs after medicine
+Cholesterol medicine,Citrus fruit,Affects drug metabolism enzymes,Choose non-citrus fruits
+Antifungal,Onion,Can increase stomach irritation with ulcer medicines,Use in moderation
+Heart medicine,Banana,High potassium may affect heart/kidney drugs,Try apple or pear instead
+Vitamin supplement,Green tea,Affects blood thinner action due to vitamin K,Use herbal tea instead
+Thyroid medicine,Green tea,Affects blood thinner action due to vitamin K,Use herbal tea instead
+Sleep medicine,High-fat food,Slows medicine absorption,"Eat light, low-fat meals"
+Blood pressure medicine,Salt,Too much salt increases blood pressure or kidney load,Use herbs or lemon for flavor
+Allergy medicine,Fried food,High fat slows absorption and strains liver,Use boiled or grilled foods
+Hormone tablet,Banana,High potassium may affect heart/kidney drugs,Try apple or pear instead
+Thyroid medicine,Coffee,Caffeine may raise BP and cause jitteriness,Limit to 1 cup or switch to decaf
+Painkiller,Red wine,Contains alcohol and histamine; risky with many medicines,Use non-alcoholic drinks
+Antacid,Soy,May reduce absorption of thyroid and hormone medicines,Eat soy few hours after medicine
+Heart medicine,Tea,Tannins reduce absorption of iron and other drugs,Drink tea 1 hr after medicine
+Thyroid medicine,Caffeine,May increase heart rate or anxiety with medicines,Limit coffee; drink water or herbal tea
+Sleep medicine,Salt,Too much salt increases blood pressure or kidney load,Use herbs or lemon for flavor
+Sleep medicine,Alcohol,Can increase drowsiness or damage liver with medicines,Avoid alcohol; drink water instead
+Antidepressant,Chocolate,Contains caffeine and tyramine; may trigger side effects,Eat in small amounts or skip
+Liver medicine,Chocolate,Contains caffeine and tyramine; may trigger side effects,Eat in small amounts or skip
+Calcium tablet,Chocolate,Contains caffeine and tyramine; may trigger side effects,Eat in small amounts or skip
+Hormone tablet,Cheese,Contains tyramine; may raise blood pressure with some drugs,Use fresh cheese in moderation
+Painkiller,Onion,Can increase stomach irritation with ulcer medicines,Use in moderation
+Cough syrup,Green tea,Affects blood thinner action due to vitamin K,Use herbal tea instead
+Cold medicine,Milk,Calcium reduces absorption of some medicines,Drink milk 2 hrs after medicine
+Cold medicine,Grapefruit,Blocks CYP3A4 enzyme and changes medicine levels,Eat oranges or apples instead
+Antidepressant,Soy,May reduce absorption of thyroid and hormone medicines,Eat soy few hours after medicine
+Ulcer medicine,Garlic,May thin blood too much with blood thinners,Use small amounts only
+Sleep medicine,Banana,High potassium may affect heart/kidney drugs,Try apple or pear instead
+TB medicine,Green tea,Affects blood thinner action due to vitamin K,Use herbal tea instead
+Antacid,Citrus fruit,Affects drug metabolism enzymes,Choose non-citrus fruits
+Liver medicine,Green tea,Affects blood thinner action due to vitamin K,Use herbal tea instead
+Fever medicine,Pickles,High salt and vinegar may irritate stomach or kidneys,Use fresh salad instead
+Iron supplement,Milk,Calcium reduces absorption of some medicines,Drink milk 2 hrs after medicine
+Heart medicine,Banana,High potassium may affect heart/kidney drugs,Try apple or pear instead
+Hormone tablet,Coffee,Caffeine may raise BP and cause jitteriness,Limit to 1 cup or switch to decaf
+Antibiotic,Banana,High potassium may affect heart/kidney drugs,Try apple or pear instead
+Asthma inhaler,Onion,Can increase stomach irritation with ulcer medicines,Use in moderation
+Antiviral,Fried food,High fat slows absorption and strains liver,Use boiled or grilled foods
+Calcium tablet,Caffeine,May increase heart rate or anxiety with medicines,Limit coffee; drink water or herbal tea
+Blood pressure medicine,Onion,Can increase stomach irritation with ulcer medicines,Use in moderation
+Cholesterol medicine,Onion,Can increase stomach irritation with ulcer medicines,Use in moderation
+Hormone tablet,Alcohol,Can increase drowsiness or damage liver with medicines,Avoid alcohol; drink water instead
+Iron supplement,Spinach,Vitamin K affects blood thinner effect,Try carrots or beans instead
+Cholesterol medicine,High-fat food,Slows medicine absorption,"Eat light, low-fat meals"
+Thyroid medicine,High-fat food,Slows medicine absorption,"Eat light, low-fat meals"
+Calcium tablet,Soy,May reduce absorption of thyroid and hormone medicines,Eat soy few hours after medicine
+Migraine medicine,Grapefruit,Blocks CYP3A4 enzyme and changes medicine levels,Eat oranges or apples instead
+Asthma inhaler,High-fat food,Slows medicine absorption,"Eat light, low-fat meals"
+Stomach medicine,Caffeine,May increase heart rate or anxiety with medicines,Limit coffee; drink water or herbal tea
+Liver medicine,Fried food,High fat slows absorption and strains liver,Use boiled or grilled foods
+Kidney medicine,Cheese,Contains tyramine; may raise blood pressure with some drugs,Use fresh cheese in moderation
+Fever medicine,Banana,High potassium may affect heart/kidney drugs,Try apple or pear instead
+Cold medicine,Banana,High potassium may affect heart/kidney drugs,Try apple or pear instead
+Sleep medicine,Pickles,High salt and vinegar may irritate stomach or kidneys,Use fresh salad instead
+Blood thinner,Grapefruit,Blocks CYP3A4 enzyme and changes medicine levels,Eat oranges or apples instead
+Ulcer medicine,Red wine,Contains alcohol and histamine; risky with many medicines,Use non-alcoholic drinks
+Heart medicine,Citrus fruit,Affects drug metabolism enzymes,Choose non-citrus fruits
+Anxiety medicine,High-fat food,Slows medicine absorption,"Eat light, low-fat meals"
+Heart medicine,Red wine,Contains alcohol and histamine; risky with many medicines,Use non-alcoholic drinks
+Blood thinner,Red wine,Contains alcohol and histamine; risky with many medicines,Use non-alcoholic drinks
+Antidepressant,Spinach,Vitamin K affects blood thinner effect,Try carrots or beans instead
+Thyroid medicine,Citrus fruit,Affects drug metabolism enzymes,Choose non-citrus fruits
+Heart medicine,Cheese,Contains tyramine; may raise blood pressure with some drugs,Use fresh cheese in moderation
+Calcium tablet,Garlic,May thin blood too much with blood thinners,Use small amounts only
+Heart medicine,Cheese,Contains tyramine; may raise blood pressure with some drugs,Use fresh cheese in moderation
+TB medicine,Tea,Tannins reduce absorption of iron and other drugs,Drink tea 1 hr after medicine
+Calcium tablet,Spinach,Vitamin K affects blood thinner effect,Try carrots or beans instead
+Cough syrup,Pickles,High salt and vinegar may irritate stomach or kidneys,Use fresh salad instead
+Kidney medicine,Citrus fruit,Affects drug metabolism enzymes,Choose non-citrus fruits
+Calcium tablet,Soy,May reduce absorption of thyroid and hormone medicines,Eat soy few hours after medicine
+Hormone tablet,Onion,Can increase stomach irritation with ulcer medicines,Use in moderation
+Painkiller,Red wine,Contains alcohol and histamine; risky with many medicines,Use non-alcoholic drinks
+Sleep medicine,Green tea,Affects blood thinner action due to vitamin K,Use herbal tea instead
+Stomach medicine,Spinach,Vitamin K affects blood thinner effect,Try carrots or beans instead
+Antibiotic,Pickles,High salt and vinegar may irritate stomach or kidneys,Use fresh salad instead
+Blood pressure medicine,Tea,Tannins reduce absorption of iron and other drugs,Drink tea 1 hr after medicine
+Stomach medicine,Tea,Tannins reduce absorption of iron and other drugs,Drink tea 1 hr after medicine
+Antibiotic,Spinach,Vitamin K affects blood thinner effect,Try carrots or beans instead
+Cough syrup,Coffee,Caffeine may raise BP and cause jitteriness,Limit to 1 cup or switch to decaf
+Antifungal,Green tea,Affects blood thinner action due to vitamin K,Use herbal tea instead
+Asthma inhaler,Caffeine,May increase heart rate or anxiety with medicines,Limit coffee; drink water or herbal tea
+Calcium tablet,Caffeine,May increase heart rate or anxiety with medicines,Limit coffee; drink water or herbal tea
+Kidney medicine,Pickles,High salt and vinegar may irritate stomach or kidneys,Use fresh salad instead
+Cough syrup,Green tea,Affects blood thinner action due to vitamin K,Use herbal tea instead
+Cough syrup,Caffeine,May increase heart rate or anxiety with medicines,Limit coffee; drink water or herbal tea
+Blood pressure medicine,Chocolate,Contains caffeine and tyramine; may trigger side effects,Eat in small amounts or skip
+Asthma inhaler,Alcohol,Can increase drowsiness or damage liver with medicines,Avoid alcohol; drink water instead
+Cold medicine,Soy,May reduce absorption of thyroid and hormone medicines,Eat soy few hours after medicine
+Diabetes medicine,High-fat food,Slows medicine absorption,"Eat light, low-fat meals"
+Cold medicine,Milk,Calcium reduces absorption of some medicines,Drink milk 2 hrs after medicine
+Antacid,Onion,Can increase stomach irritation with ulcer medicines,Use in moderation
+Antacid,Onion,Can increase stomach irritation with ulcer medicines,Use in moderation
+Thyroid medicine,Soy,May reduce absorption of thyroid and hormone medicines,Eat soy few hours after medicine
+Diabetes medicine,Red wine,Contains alcohol and histamine; risky with many medicines,Use non-alcoholic drinks
+Stomach medicine,Chocolate,Contains caffeine and tyramine; may trigger side effects,Eat in small amounts or skip
+TB medicine,Tea,Tannins reduce absorption of iron and other drugs,Drink tea 1 hr after medicine
+Antiviral,Milk,Calcium reduces absorption of some medicines,Drink milk 2 hrs after medicine
+Sleep medicine,Alcohol,Can increase drowsiness or damage liver with medicines,Avoid alcohol; drink water instead
+Cold medicine,Red wine,Contains alcohol and histamine; risky with many medicines,Use non-alcoholic drinks
+Fever medicine,Spinach,Vitamin K affects blood thinner effect,Try carrots or beans instead
+Calcium tablet,Pickles,High salt and vinegar may irritate stomach or kidneys,Use fresh salad instead
+Kidney medicine,Cheese,Contains tyramine; may raise blood pressure with some drugs,Use fresh cheese in moderation
+Cold medicine,Coffee,Caffeine may raise BP and cause jitteriness,Limit to 1 cup or switch to decaf
+Vitamin supplement,Coffee,Caffeine may raise BP and cause jitteriness,Limit to 1 cup or switch to decaf
+Allergy medicine,Garlic,May thin blood too much with blood thinners,Use small amounts only
+Asthma inhaler,Pickles,High salt and vinegar may irritate stomach or kidneys,Use fresh salad instead
+Diabetes medicine,Green tea,Affects blood thinner action due to vitamin K,Use herbal tea instead
+Anxiety medicine,Spinach,Vitamin K affects blood thinner effect,Try carrots or beans instead
+Antifungal,Citrus fruit,Affects drug metabolism enzymes,Choose non-citrus fruits
+Antidepressant,Pickles,High salt and vinegar may irritate stomach or kidneys,Use fresh salad instead
+Cold medicine,Red wine,Contains alcohol and histamine; risky with many medicines,Use non-alcoholic drinks
+TB medicine,Soy,May reduce absorption of thyroid and hormone medicines,Eat soy few hours after medicine
+Blood thinner,Citrus fruit,Affects drug metabolism enzymes,Choose non-citrus fruits
+Antacid,Spinach,Vitamin K affects blood thinner effect,Try carrots or beans instead
+Asthma inhaler,Spinach,Vitamin K affects blood thinner effect,Try carrots or beans instead
+Anxiety medicine,Red wine,Contains alcohol and histamine; risky with many medicines,Use non-alcoholic drinks
+Blood pressure medicine,Alcohol,Can increase drowsiness or damage liver with medicines,Avoid alcohol; drink water instead
+Asthma inhaler,Green tea,Affects blood thinner action due to vitamin K,Use herbal tea instead
+Migraine medicine,Spinach,Vitamin K affects blood thinner effect,Try carrots or beans instead
+Migraine medicine,High-fat food,Slows medicine absorption,"Eat light, low-fat meals"
+Allergy medicine,Green tea,Affects blood thinner action due to vitamin K,Use herbal tea instead
+Antidepressant,High-fat food,Slows medicine absorption,"Eat light, low-fat meals"
+Stomach medicine,Cheese,Contains tyramine; may raise blood pressure with some drugs,Use fresh cheese in moderation
+Liver medicine,Grapefruit,Blocks CYP3A4 enzyme and changes medicine levels,Eat oranges or apples instead
+Calcium tablet,Coffee,Caffeine may raise BP and cause jitteriness,Limit to 1 cup or switch to decaf
+Blood pressure medicine,Cheese,Contains tyramine; may raise blood pressure with some drugs,Use fresh cheese in moderation
+Liver medicine,Cheese,Contains tyramine; may raise blood pressure with some drugs,Use fresh cheese in moderation
+Blood pressure medicine,Soy,May reduce absorption of thyroid and hormone medicines,Eat soy few hours after medicine
+Antiviral,Onion,Can increase stomach irritation with ulcer medicines,Use in moderation
+Cold medicine,Coffee,Caffeine may raise BP and cause jitteriness,Limit to 1 cup or switch to decaf
+Allergy medicine,Tea,Tannins reduce absorption of iron and other drugs,Drink tea 1 hr after medicine
+Blood pressure medicine,High-fat food,Slows medicine absorption,"Eat light, low-fat meals"
+Heart medicine,Tea,Tannins reduce absorption of iron and other drugs,Drink tea 1 hr after medicine
+Calcium tablet,Soy,May reduce absorption of thyroid and hormone medicines,Eat soy few hours after medicine
+Allergy medicine,High-fat food,Slows medicine absorption,"Eat light, low-fat meals"
+Antifungal,Milk,Calcium reduces absorption of some medicines,Drink milk 2 hrs after medicine
+Calcium tablet,Garlic,May thin blood too much with blood thinners,Use small amounts only
+Cough syrup,Caffeine,May increase heart rate or anxiety with medicines,Limit coffee; drink water or herbal tea
+Iron supplement,Soy,May reduce absorption of thyroid and hormone medicines,Eat soy few hours after medicine
+Antidepressant,Green tea,Affects blood thinner action due to vitamin K,Use herbal tea instead
+Arthritis medicine,Alcohol,Can increase drowsiness or damage liver with medicines,Avoid alcohol; drink water instead
+Antibiotic,Green tea,Affects blood thinner action due to vitamin K,Use herbal tea instead
+Blood pressure medicine,Banana,High potassium may affect heart/kidney drugs,Try apple or pear instead
+Ulcer medicine,Banana,High potassium may affect heart/kidney drugs,Try apple or pear instead
+Iron supplement,Fried food,High fat slows absorption and strains liver,Use boiled or grilled foods
+Cholesterol medicine,Soy,May reduce absorption of thyroid and hormone medicines,Eat soy few hours after medicine
+Diabetes medicine,Banana,High potassium may affect heart/kidney drugs,Try apple or pear instead
+Antidepressant,Pickles,High salt and vinegar may irritate stomach or kidneys,Use fresh salad instead
+Ulcer medicine,Alcohol,Can increase drowsiness or damage liver with medicines,Avoid alcohol; drink water instead
+Antidepressant,Red wine,Contains alcohol and histamine; risky with many medicines,Use non-alcoholic drinks
+Migraine medicine,Banana,High potassium may affect heart/kidney drugs,Try apple or pear instead
+Asthma inhaler,Chocolate,Contains caffeine and tyramine; may trigger side effects,Eat in small amounts or skip
+TB medicine,Grapefruit,Blocks CYP3A4 enzyme and changes medicine levels,Eat oranges or apples instead
+Liver medicine,Spinach,Vitamin K affects blood thinner effect,Try carrots or beans instead
+Kidney medicine,Banana,High potassium may affect heart/kidney drugs,Try apple or pear instead
+Antibiotic,Banana,High potassium may affect heart/kidney drugs,Try apple or pear instead
+Migraine medicine,Caffeine,May increase heart rate or anxiety with medicines,Limit coffee; drink water or herbal tea
+Sleep medicine,Citrus fruit,Affects drug metabolism enzymes,Choose non-citrus fruits
+Arthritis medicine,Salt,Too much salt increases blood pressure or kidney load,Use herbs or lemon for flavor
+Arthritis medicine,Pickles,High salt and vinegar may irritate stomach or kidneys,Use fresh salad instead
+Cold medicine,Coffee,Caffeine may raise BP and cause jitteriness,Limit to 1 cup or switch to decaf
+Stomach medicine,Green tea,Affects blood thinner action due to vitamin K,Use herbal tea instead
+Calcium tablet,Cheese,Contains tyramine; may raise blood pressure with some drugs,Use fresh cheese in moderation
+Fever medicine,Grapefruit,Blocks CYP3A4 enzyme and changes medicine levels,Eat oranges or apples instead
+Ulcer medicine,Spinach,Vitamin K affects blood thinner effect,Try carrots or beans instead
+Calcium tablet,Green tea,Affects blood thinner action due to vitamin K,Use herbal tea instead
+Painkiller,Red wine,Contains alcohol and histamine; risky with many medicines,Use non-alcoholic drinks
+Liver medicine,Green tea,Affects blood thinner action due to vitamin K,Use herbal tea instead
+Heart medicine,Chocolate,Contains caffeine and tyramine; may trigger side effects,Eat in small amounts or skip
+Cough syrup,Citrus fruit,Affects drug metabolism enzymes,Choose non-citrus fruits
+Migraine medicine,Green tea,Affects blood thinner action due to vitamin K,Use herbal tea instead
+Stomach medicine,Tea,Tannins reduce absorption of iron and other drugs,Drink tea 1 hr after medicine
+Antibiotic,Grapefruit,Blocks CYP3A4 enzyme and changes medicine levels,Eat oranges or apples instead
+Antibiotic,Grapefruit,Blocks CYP3A4 enzyme and changes medicine levels,Eat oranges or apples instead
+Ulcer medicine,Tea,Tannins reduce absorption of iron and other drugs,Drink tea 1 hr after medicine
+Cold medicine,Tea,Tannins reduce absorption of iron and other drugs,Drink tea 1 hr after medicine
+Vitamin supplement,Caffeine,May increase heart rate or anxiety with medicines,Limit coffee; drink water or herbal tea
+Kidney medicine,Pickles,High salt and vinegar may irritate stomach or kidneys,Use fresh salad instead
+Antifungal,High-fat food,Slows medicine absorption,"Eat light, low-fat meals"
+Cold medicine,Salt,Too much salt increases blood pressure or kidney load,Use herbs or lemon for flavor
+Heart medicine,Cheese,Contains tyramine; may raise blood pressure with some drugs,Use fresh cheese in moderation
+Hormone tablet,Fried food,High fat slows absorption and strains liver,Use boiled or grilled foods
+Anxiety medicine,Garlic,May thin blood too much with blood thinners,Use small amounts only
+Blood thinner,Green tea,Affects blood thinner action due to vitamin K,Use herbal tea instead
+Heart medicine,Milk,Calcium reduces absorption of some medicines,Drink milk 2 hrs after medicine
+Vitamin supplement,Grapefruit,Blocks CYP3A4 enzyme and changes medicine levels,Eat oranges or apples instead
+Antacid,Chocolate,Contains caffeine and tyramine; may trigger side effects,Eat in small amounts or skip
+Asthma inhaler,Onion,Can increase stomach irritation with ulcer medicines,Use in moderation
+Blood pressure medicine,Red wine,Contains alcohol and histamine; risky with many medicines,Use non-alcoholic drinks
+Kidney medicine,Tea,Tannins reduce absorption of iron and other drugs,Drink tea 1 hr after medicine
+Cholesterol medicine,Pickles,High salt and vinegar may irritate stomach or kidneys,Use fresh salad instead
+Cough syrup,Onion,Can increase stomach irritation with ulcer medicines,Use in moderation
+Heart medicine,Coffee,Caffeine may raise BP and cause jitteriness,Limit to 1 cup or switch to decaf
+Calcium tablet,High-fat food,Slows medicine absorption,"Eat light, low-fat meals"
+Blood pressure medicine,Tea,Tannins reduce absorption of iron and other drugs,Drink tea 1 hr after medicine
+Blood thinner,Tea,Tannins reduce absorption of iron and other drugs,Drink tea 1 hr after medicine
+Kidney medicine,Garlic,May thin blood too much with blood thinners,Use small amounts only
+Cold medicine,Garlic,May thin blood too much with blood thinners,Use small amounts only
+Kidney medicine,Tea,Tannins reduce absorption of iron and other drugs,Drink tea 1 hr after medicine
+Antibiotic,Milk,Calcium reduces absorption of some medicines,Drink milk 2 hrs after medicine
+Cholesterol medicine,Banana,High potassium may affect heart/kidney drugs,Try apple or pear instead
+Stomach medicine,Salt,Too much salt increases blood pressure or kidney load,Use herbs or lemon for flavor
+Ulcer medicine,Banana,High potassium may affect heart/kidney drugs,Try apple or pear instead
+Sleep medicine,Pickles,High salt and vinegar may irritate stomach or kidneys,Use fresh salad instead
+Ulcer medicine,Tea,Tannins reduce absorption of iron and other drugs,Drink tea 1 hr after medicine
+Kidney medicine,Tea,Tannins reduce absorption of iron and other drugs,Drink tea 1 hr after medicine
+Fever medicine,Chocolate,Contains caffeine and tyramine; may trigger side effects,Eat in small amounts or skip
+Hormone tablet,High-fat food,Slows medicine absorption,"Eat light, low-fat meals"
+Heart medicine,Banana,High potassium may affect heart/kidney drugs,Try apple or pear instead
+Stomach medicine,Cheese,Contains tyramine; may raise blood pressure with some drugs,Use fresh cheese in moderation
+Thyroid medicine,Banana,High potassium may affect heart/kidney drugs,Try apple or pear instead
+Vitamin supplement,Red wine,Contains alcohol and histamine; risky with many medicines,Use non-alcoholic drinks
+Antifungal,Soy,May reduce absorption of thyroid and hormone medicines,Eat soy few hours after medicine
+Hormone tablet,High-fat food,Slows medicine absorption,"Eat light, low-fat meals"
+Antidepressant,Red wine,Contains alcohol and histamine; risky with many medicines,Use non-alcoholic drinks
+Diabetes medicine,Salt,Too much salt increases blood pressure or kidney load,Use herbs or lemon for flavor
+Ulcer medicine,Onion,Can increase stomach irritation with ulcer medicines,Use in moderation
+Blood pressure medicine,Soy,May reduce absorption of thyroid and hormone medicines,Eat soy few hours after medicine
+Blood pressure medicine,Green tea,Affects blood thinner action due to vitamin K,Use herbal tea instead
+Arthritis medicine,Coffee,Caffeine may raise BP and cause jitteriness,Limit to 1 cup or switch to decaf
+Asthma inhaler,Garlic,May thin blood too much with blood thinners,Use small amounts only
+Antidepressant,Salt,Too much salt increases blood pressure or kidney load,Use herbs or lemon for flavor
+Ulcer medicine,Onion,Can increase stomach irritation with ulcer medicines,Use in moderation
+Calcium tablet,Grapefruit,Blocks CYP3A4 enzyme and changes medicine levels,Eat oranges or apples instead
+Calcium tablet,High-fat food,Slows medicine absorption,"Eat light, low-fat meals"
+Anxiety medicine,Grapefruit,Blocks CYP3A4 enzyme and changes medicine levels,Eat oranges or apples instead
+Hormone tablet,Coffee,Caffeine may raise BP and cause jitteriness,Limit to 1 cup or switch to decaf
+Calcium tablet,High-fat food,Slows medicine absorption,"Eat light, low-fat meals"
+Vitamin supplement,Tea,Tannins reduce absorption of iron and other drugs,Drink tea 1 hr after medicine
+Cold medicine,Tea,Tannins reduce absorption of iron and other drugs,Drink tea 1 hr after medicine
+Calcium tablet,Tea,Tannins reduce absorption of iron and other drugs,Drink tea 1 hr after medicine
+Iron supplement,High-fat food,Slows medicine absorption,"Eat light, low-fat meals"
+Arthritis medicine,Banana,High potassium may affect heart/kidney drugs,Try apple or pear instead
+Blood pressure medicine,Salt,Too much salt increases blood pressure or kidney load,Use herbs or lemon for flavor
+Thyroid medicine,Red wine,Contains alcohol and histamine; risky with many medicines,Use non-alcoholic drinks
+Iron supplement,Red wine,Contains alcohol and histamine; risky with many medicines,Use non-alcoholic drinks
+Anxiety medicine,Spinach,Vitamin K affects blood thinner effect,Try carrots or beans instead
+Diabetes medicine,Pickles,High salt and vinegar may irritate stomach or kidneys,Use fresh salad instead
+Ulcer medicine,Milk,Calcium reduces absorption of some medicines,Drink milk 2 hrs after medicine
+Iron supplement,Pickles,High salt and vinegar may irritate stomach or kidneys,Use fresh salad instead
+Diabetes medicine,Soy,May reduce absorption of thyroid and hormone medicines,Eat soy few hours after medicine
+Vitamin supplement,Onion,Can increase stomach irritation with ulcer medicines,Use in moderation
+Antidepressant,Citrus fruit,Affects drug metabolism enzymes,Choose non-citrus fruits
+Antacid,Spinach,Vitamin K affects blood thinner effect,Try carrots or beans instead
+Cough syrup,Soy,May reduce absorption of thyroid and hormone medicines,Eat soy few hours after medicine
+Antifungal,Red wine,Contains alcohol and histamine; risky with many medicines,Use non-alcoholic drinks
+Liver medicine,Grapefruit,Blocks CYP3A4 enzyme and changes medicine levels,Eat oranges or apples instead
+Hormone tablet,Citrus fruit,Affects drug metabolism enzymes,Choose non-citrus fruits
+Asthma inhaler,Red wine,Contains alcohol and histamine; risky with many medicines,Use non-alcoholic drinks
+Ulcer medicine,Garlic,May thin blood too much with blood thinners,Use small amounts only
+Stomach medicine,Red wine,Contains alcohol and histamine; risky with many medicines,Use non-alcoholic drinks
+Painkiller,Spinach,Vitamin K affects blood thinner effect,Try carrots or beans instead
+Antifungal,Soy,May reduce absorption of thyroid and hormone medicines,Eat soy few hours after medicine
+Liver medicine,Green tea,Affects blood thinner action due to vitamin K,Use herbal tea instead
+Fever medicine,Milk,Calcium reduces absorption of some medicines,Drink milk 2 hrs after medicine
+Diabetes medicine,Banana,High potassium may affect heart/kidney drugs,Try apple or pear instead
+Iron supplement,Alcohol,Can increase drowsiness or damage liver with medicines,Avoid alcohol; drink water instead
+Antibiotic,High-fat food,Slows medicine absorption,"Eat light, low-fat meals"
+Cough syrup,Caffeine,May increase heart rate or anxiety with medicines,Limit coffee; drink water or herbal tea
+Heart medicine,Red wine,Contains alcohol and histamine; risky with many medicines,Use non-alcoholic drinks
+Antifungal,Soy,May reduce absorption of thyroid and hormone medicines,Eat soy few hours after medicine
+Antiviral,Spinach,Vitamin K affects blood thinner effect,Try carrots or beans instead
+Migraine medicine,Garlic,May thin blood too much with blood thinners,Use small amounts only
+Kidney medicine,Salt,Too much salt increases blood pressure or kidney load,Use herbs or lemon for flavor
+Allergy medicine,Citrus fruit,Affects drug metabolism enzymes,Choose non-citrus fruits
+Sleep medicine,Banana,High potassium may affect heart/kidney drugs,Try apple or pear instead
+Blood thinner,Milk,Calcium reduces absorption of some medicines,Drink milk 2 hrs after medicine
+Vitamin supplement,Citrus fruit,Affects drug metabolism enzymes,Choose non-citrus fruits
+Kidney medicine,Coffee,Caffeine may raise BP and cause jitteriness,Limit to 1 cup or switch to decaf
+Cholesterol medicine,Milk,Calcium reduces absorption of some medicines,Drink milk 2 hrs after medicine
+Painkiller,Milk,Calcium reduces absorption of some medicines,Drink milk 2 hrs after medicine
+Stomach medicine,Cheese,Contains tyramine; may raise blood pressure with some drugs,Use fresh cheese in moderation
+Thyroid medicine,Grapefruit,Blocks CYP3A4 enzyme and changes medicine levels,Eat oranges or apples instead
+Cough syrup,Fried food,High fat slows absorption and strains liver,Use boiled or grilled foods
+Antiviral,Green tea,Affects blood thinner action due to vitamin K,Use herbal tea instead
+Antidepressant,Onion,Can increase stomach irritation with ulcer medicines,Use in moderation
+Blood pressure medicine,Red wine,Contains alcohol and histamine; risky with many medicines,Use non-alcoholic drinks
+Vitamin supplement,Pickles,High salt and vinegar may irritate stomach or kidneys,Use fresh salad instead
+Hormone tablet,Banana,High potassium may affect heart/kidney drugs,Try apple or pear instead
+Blood thinner,Milk,Calcium reduces absorption of some medicines,Drink milk 2 hrs after medicine
+Arthritis medicine,Green tea,Affects blood thinner action due to vitamin K,Use herbal tea instead
+Sleep medicine,Fried food,High fat slows absorption and strains liver,Use boiled or grilled foods
+Arthritis medicine,Green tea,Affects blood thinner action due to vitamin K,Use herbal tea instead
+Ulcer medicine,Pickles,High salt and vinegar may irritate stomach or kidneys,Use fresh salad instead
+Ulcer medicine,Spinach,Vitamin K affects blood thinner effect,Try carrots or beans instead
+Blood pressure medicine,Green tea,Affects blood thinner action due to vitamin K,Use herbal tea instead
+Diabetes medicine,Citrus fruit,Affects drug metabolism enzymes,Choose non-citrus fruits
+Antifungal,Salt,Too much salt increases blood pressure or kidney load,Use herbs or lemon for flavor
+TB medicine,Caffeine,May increase heart rate or anxiety with medicines,Limit coffee; drink water or herbal tea
+Antacid,Tea,Tannins reduce absorption of iron and other drugs,Drink tea 1 hr after medicine
+Anxiety medicine,Caffeine,May increase heart rate or anxiety with medicines,Limit coffee; drink water or herbal tea
+Stomach medicine,Banana,High potassium may affect heart/kidney drugs,Try apple or pear instead
+Antibiotic,High-fat food,Slows medicine absorption,"Eat light, low-fat meals"
+Cough syrup,Soy,May reduce absorption of thyroid and hormone medicines,Eat soy few hours after medicine
+Cough syrup,Chocolate,Contains caffeine and tyramine; may trigger side effects,Eat in small amounts or skip
+Antiviral,Tea,Tannins reduce absorption of iron and other drugs,Drink tea 1 hr after medicine
+Cholesterol medicine,Onion,Can increase stomach irritation with ulcer medicines,Use in moderation
+Antacid,Garlic,May thin blood too much with blood thinners,Use small amounts only
+Painkiller,Soy,May reduce absorption of thyroid and hormone medicines,Eat soy few hours after medicine
+Diabetes medicine,Tea,Tannins reduce absorption of iron and other drugs,Drink tea 1 hr after medicine
+Anxiety medicine,Garlic,May thin blood too much with blood thinners,Use small amounts only
+Diabetes medicine,Fried food,High fat slows absorption and strains liver,Use boiled or grilled foods
+Calcium tablet,Spinach,Vitamin K affects blood thinner effect,Try carrots or beans instead
+Painkiller,Green tea,Affects blood thinner action due to vitamin K,Use herbal tea instead
+Hormone tablet,Garlic,May thin blood too much with blood thinners,Use small amounts only
+Heart medicine,Garlic,May thin blood too much with blood thinners,Use small amounts only
+Anxiety medicine,Onion,Can increase stomach irritation with ulcer medicines,Use in moderation
+Anxiety medicine,Green tea,Affects blood thinner action due to vitamin K,Use herbal tea instead
+Diabetes medicine,Onion,Can increase stomach irritation with ulcer medicines,Use in moderation
+Cholesterol medicine,Caffeine,May increase heart rate or anxiety with medicines,Limit coffee; drink water or herbal tea
+Asthma inhaler,Green tea,Affects blood thinner action due to vitamin K,Use herbal tea instead
+Liver medicine,Grapefruit,Blocks CYP3A4 enzyme and changes medicine levels,Eat oranges or apples instead
+Hormone tablet,Caffeine,May increase heart rate or anxiety with medicines,Limit coffee; drink water or herbal tea
+Calcium tablet,Coffee,Caffeine may raise BP and cause jitteriness,Limit to 1 cup or switch to decaf
+Asthma inhaler,Caffeine,May increase heart rate or anxiety with medicines,Limit coffee; drink water or herbal tea
+TB medicine,Garlic,May thin blood too much with blood thinners,Use small amounts only
+Blood pressure medicine,Spinach,Vitamin K affects blood thinner effect,Try carrots or beans instead
+Antidepressant,Tea,Tannins reduce absorption of iron and other drugs,Drink tea 1 hr after medicine
+Blood thinner,Coffee,Caffeine may raise BP and cause jitteriness,Limit to 1 cup or switch to decaf
+Cough syrup,Grapefruit,Blocks CYP3A4 enzyme and changes medicine levels,Eat oranges or apples instead
+Painkiller,Green tea,Affects blood thinner action due to vitamin K,Use herbal tea instead
+Antibiotic,Tea,Tannins reduce absorption of iron and other drugs,Drink tea 1 hr after medicine
+Ulcer medicine,Grapefruit,Blocks CYP3A4 enzyme and changes medicine levels,Eat oranges or apples instead
+Arthritis medicine,Grapefruit,Blocks CYP3A4 enzyme and changes medicine levels,Eat oranges or apples instead
+Antibiotic,Fried food,High fat slows absorption and strains liver,Use boiled or grilled foods
+Antifungal,Garlic,May thin blood too much with blood thinners,Use small amounts only
+Antidepressant,Soy,May reduce absorption of thyroid and hormone medicines,Eat soy few hours after medicine
+Blood thinner,Alcohol,Can increase drowsiness or damage liver with medicines,Avoid alcohol; drink water instead
+Antibiotic,Red wine,Contains alcohol and histamine; risky with many medicines,Use non-alcoholic drinks
+Cholesterol medicine,Coffee,Caffeine may raise BP and cause jitteriness,Limit to 1 cup or switch to decaf
+Arthritis medicine,Garlic,May thin blood too much with blood thinners,Use small amounts only
+Heart medicine,Coffee,Caffeine may raise BP and cause jitteriness,Limit to 1 cup or switch to decaf
+Cough syrup,High-fat food,Slows medicine absorption,"Eat light, low-fat meals"
+Cough syrup,Green tea,Affects blood thinner action due to vitamin K,Use herbal tea instead
+Cough syrup,Banana,High potassium may affect heart/kidney drugs,Try apple or pear instead
+Ulcer medicine,Spinach,Vitamin K affects blood thinner effect,Try carrots or beans instead
+Iron supplement,Alcohol,Can increase drowsiness or damage liver with medicines,Avoid alcohol; drink water instead
+Antidepressant,Caffeine,May increase heart rate or anxiety with medicines,Limit coffee; drink water or herbal tea
+Anxiety medicine,Onion,Can increase stomach irritation with ulcer medicines,Use in moderation
+TB medicine,Chocolate,Contains caffeine and tyramine; may trigger side effects,Eat in small amounts or skip
+Stomach medicine,Chocolate,Contains caffeine and tyramine; may trigger side effects,Eat in small amounts or skip
+Arthritis medicine,Alcohol,Can increase drowsiness or damage liver with medicines,Avoid alcohol; drink water instead
+Thyroid medicine,Milk,Calcium reduces absorption of some medicines,Drink milk 2 hrs after medicine
+Calcium tablet,Garlic,May thin blood too much with blood thinners,Use small amounts only
+Asthma inhaler,Fried food,High fat slows absorption and strains liver,Use boiled or grilled foods
+Cholesterol medicine,Grapefruit,Blocks CYP3A4 enzyme and changes medicine levels,Eat oranges or apples instead
+Allergy medicine,Chocolate,Contains caffeine and tyramine; may trigger side effects,Eat in small amounts or skip
+Cholesterol medicine,Onion,Can increase stomach irritation with ulcer medicines,Use in moderation
+Calcium tablet,Spinach,Vitamin K affects blood thinner effect,Try carrots or beans instead
+Anxiety medicine,Caffeine,May increase heart rate or anxiety with medicines,Limit coffee; drink water or herbal tea
+Antacid,Coffee,Caffeine may raise BP and cause jitteriness,Limit to 1 cup or switch to decaf
+Blood thinner,Pickles,High salt and vinegar may irritate stomach or kidneys,Use fresh salad instead
+Antiviral,Onion,Can increase stomach irritation with ulcer medicines,Use in moderation
+Blood pressure medicine,Salt,Too much salt increases blood pressure or kidney load,Use herbs or lemon for flavor
+Cough syrup,Green tea,Affects blood thinner action due to vitamin K,Use herbal tea instead
+Antacid,Coffee,Caffeine may raise BP and cause jitteriness,Limit to 1 cup or switch to decaf
+Antifungal,Fried food,High fat slows absorption and strains liver,Use boiled or grilled foods
+Allergy medicine,Caffeine,May increase heart rate or anxiety with medicines,Limit coffee; drink water or herbal tea
+Ulcer medicine,Pickles,High salt and vinegar may irritate stomach or kidneys,Use fresh salad instead
+Diabetes medicine,Grapefruit,Blocks CYP3A4 enzyme and changes medicine levels,Eat oranges or apples instead
+Antifungal,Milk,Calcium reduces absorption of some medicines,Drink milk 2 hrs after medicine
+Vitamin supplement,Pickles,High salt and vinegar may irritate stomach or kidneys,Use fresh salad instead
+Hormone tablet,Green tea,Affects blood thinner action due to vitamin K,Use herbal tea instead
+Ulcer medicine,Green tea,Affects blood thinner action due to vitamin K,Use herbal tea instead
+Stomach medicine,Soy,May reduce absorption of thyroid and hormone medicines,Eat soy few hours after medicine
+Blood pressure medicine,Soy,May reduce absorption of thyroid and hormone medicines,Eat soy few hours after medicine
+Sleep medicine,Green tea,Affects blood thinner action due to vitamin K,Use herbal tea instead
+Antibiotic,Cheese,Contains tyramine; may raise blood pressure with some drugs,Use fresh cheese in moderation
+Ulcer medicine,Alcohol,Can increase drowsiness or damage liver with medicines,Avoid alcohol; drink water instead
+Stomach medicine,Milk,Calcium reduces absorption of some medicines,Drink milk 2 hrs after medicine
+Kidney medicine,Pickles,High salt and vinegar may irritate stomach or kidneys,Use fresh salad instead
+TB medicine,Citrus fruit,Affects drug metabolism enzymes,Choose non-citrus fruits
+Antiviral,Red wine,Contains alcohol and histamine; risky with many medicines,Use non-alcoholic drinks
+Asthma inhaler,Grapefruit,Blocks CYP3A4 enzyme and changes medicine levels,Eat oranges or apples instead
+Stomach medicine,Cheese,Contains tyramine; may raise blood pressure with some drugs,Use fresh cheese in moderation
+Antiviral,Spinach,Vitamin K affects blood thinner effect,Try carrots or beans instead
+Fever medicine,Banana,High potassium may affect heart/kidney drugs,Try apple or pear instead
+Anxiety medicine,Milk,Calcium reduces absorption of some medicines,Drink milk 2 hrs after medicine
+TB medicine,Pickles,High salt and vinegar may irritate stomach or kidneys,Use fresh salad instead
+Liver medicine,Milk,Calcium reduces absorption of some medicines,Drink milk 2 hrs after medicine
+Antifungal,Chocolate,Contains caffeine and tyramine; may trigger side effects,Eat in small amounts or skip
+Heart medicine,Spinach,Vitamin K affects blood thinner effect,Try carrots or beans instead
+Asthma inhaler,Citrus fruit,Affects drug metabolism enzymes,Choose non-citrus fruits
+Antidepressant,Tea,Tannins reduce absorption of iron and other drugs,Drink tea 1 hr after medicine
+Vitamin supplement,Red wine,Contains alcohol and histamine; risky with many medicines,Use non-alcoholic drinks
+Hormone tablet,Milk,Calcium reduces absorption of some medicines,Drink milk 2 hrs after medicine
+Iron supplement,Red wine,Contains alcohol and histamine; risky with many medicines,Use non-alcoholic drinks
+Vitamin supplement,Spinach,Vitamin K affects blood thinner effect,Try carrots or beans instead
+Antibiotic,Spinach,Vitamin K affects blood thinner effect,Try carrots or beans instead
+Diabetes medicine,Garlic,May thin blood too much with blood thinners,Use small amounts only
+Blood pressure medicine,Soy,May reduce absorption of thyroid and hormone medicines,Eat soy few hours after medicine
+Diabetes medicine,Pickles,High salt and vinegar may irritate stomach or kidneys,Use fresh salad instead
+Fever medicine,Salt,Too much salt increases blood pressure or kidney load,Use herbs or lemon for flavor
+Thyroid medicine,Chocolate,Contains caffeine and tyramine; may trigger side effects,Eat in small amounts or skip
+Hormone tablet,Banana,High potassium may affect heart/kidney drugs,Try apple or pear instead
+Fever medicine,Pickles,High salt and vinegar may irritate stomach or kidneys,Use fresh salad instead
+Cholesterol medicine,Soy,May reduce absorption of thyroid and hormone medicines,Eat soy few hours after medicine
+Cold medicine,High-fat food,Slows medicine absorption,"Eat light, low-fat meals"
+Kidney medicine,Coffee,Caffeine may raise BP and cause jitteriness,Limit to 1 cup or switch to decaf
+Antidepressant,Garlic,May thin blood too much with blood thinners,Use small amounts only
+Blood thinner,Chocolate,Contains caffeine and tyramine; may trigger side effects,Eat in small amounts or skip
+Blood thinner,Soy,May reduce absorption of thyroid and hormone medicines,Eat soy few hours after medicine
+Cold medicine,Milk,Calcium reduces absorption of some medicines,Drink milk 2 hrs after medicine
+Cough syrup,Tea,Tannins reduce absorption of iron and other drugs,Drink tea 1 hr after medicine
+Asthma inhaler,Citrus fruit,Affects drug metabolism enzymes,Choose non-citrus fruits
+Heart medicine,Grapefruit,Blocks CYP3A4 enzyme and changes medicine levels,Eat oranges or apples instead
+Cough syrup,Red wine,Contains alcohol and histamine; risky with many medicines,Use non-alcoholic drinks
+Cholesterol medicine,Garlic,May thin blood too much with blood thinners,Use small amounts only
+Arthritis medicine,High-fat food,Slows medicine absorption,"Eat light, low-fat meals"
+Liver medicine,Alcohol,Can increase drowsiness or damage liver with medicines,Avoid alcohol; drink water instead
+Allergy medicine,Green tea,Affects blood thinner action due to vitamin K,Use herbal tea instead
+Antidepressant,Banana,High potassium may affect heart/kidney drugs,Try apple or pear instead
+Arthritis medicine,Cheese,Contains tyramine; may raise blood pressure with some drugs,Use fresh cheese in moderation
+Antacid,Tea,Tannins reduce absorption of iron and other drugs,Drink tea 1 hr after medicine
+Sleep medicine,Grapefruit,Blocks CYP3A4 enzyme and changes medicine levels,Eat oranges or apples instead
+Liver medicine,Soy,May reduce absorption of thyroid and hormone medicines,Eat soy few hours after medicine
+Kidney medicine,Garlic,May thin blood too much with blood thinners,Use small amounts only
+Hormone tablet,Red wine,Contains alcohol and histamine; risky with many medicines,Use non-alcoholic drinks
+TB medicine,Green tea,Affects blood thinner action due to vitamin K,Use herbal tea instead
+Cold medicine,Citrus fruit,Affects drug metabolism enzymes,Choose non-citrus fruits
+Antacid,Coffee,Caffeine may raise BP and cause jitteriness,Limit to 1 cup or switch to decaf
+Arthritis medicine,Cheese,Contains tyramine; may raise blood pressure with some drugs,Use fresh cheese in moderation
+Liver medicine,Spinach,Vitamin K affects blood thinner effect,Try carrots or beans instead
+Painkiller,Chocolate,Contains caffeine and tyramine; may trigger side effects,Eat in small amounts or skip
+Antidepressant,Banana,High potassium may affect heart/kidney drugs,Try apple or pear instead
+Cholesterol medicine,Milk,Calcium reduces absorption of some medicines,Drink milk 2 hrs after medicine
+Cough syrup,Garlic,May thin blood too much with blood thinners,Use small amounts only
+Iron supplement,Green tea,Affects blood thinner action due to vitamin K,Use herbal tea instead
+Anxiety medicine,Citrus fruit,Affects drug metabolism enzymes,Choose non-citrus fruits
+Cholesterol medicine,Garlic,May thin blood too much with blood thinners,Use small amounts only
+Antifungal,Soy,May reduce absorption of thyroid and hormone medicines,Eat soy few hours after medicine
+Iron supplement,Alcohol,Can increase drowsiness or damage liver with medicines,Avoid alcohol; drink water instead
+Cough syrup,Caffeine,May increase heart rate or anxiety with medicines,Limit coffee; drink water or herbal tea
+TB medicine,Banana,High potassium may affect heart/kidney drugs,Try apple or pear instead
+Arthritis medicine,Chocolate,Contains caffeine and tyramine; may trigger side effects,Eat in small amounts or skip
+Antacid,Coffee,Caffeine may raise BP and cause jitteriness,Limit to 1 cup or switch to decaf
+Blood pressure medicine,Cheese,Contains tyramine; may raise blood pressure with some drugs,Use fresh cheese in moderation
+Heart medicine,Garlic,May thin blood too much with blood thinners,Use small amounts only
+Anxiety medicine,Caffeine,May increase heart rate or anxiety with medicines,Limit coffee; drink water or herbal tea
+Allergy medicine,Cheese,Contains tyramine; may raise blood pressure with some drugs,Use fresh cheese in moderation
+Antiviral,Cheese,Contains tyramine; may raise blood pressure with some drugs,Use fresh cheese in moderation
+Thyroid medicine,Grapefruit,Blocks CYP3A4 enzyme and changes medicine levels,Eat oranges or apples instead
+Blood thinner,Salt,Too much salt increases blood pressure or kidney load,Use herbs or lemon for flavor
+Iron supplement,Milk,Calcium reduces absorption of some medicines,Drink milk 2 hrs after medicine
+Diabetes medicine,Pickles,High salt and vinegar may irritate stomach or kidneys,Use fresh salad instead
+Blood pressure medicine,Pickles,High salt and vinegar may irritate stomach or kidneys,Use fresh salad instead
+Ulcer medicine,Grapefruit,Blocks CYP3A4 enzyme and changes medicine levels,Eat oranges or apples instead
+Painkiller,Alcohol,Can increase drowsiness or damage liver with medicines,Avoid alcohol; drink water instead
+Blood pressure medicine,High-fat food,Slows medicine absorption,"Eat light, low-fat meals"
+Stomach medicine,Spinach,Vitamin K affects blood thinner effect,Try carrots or beans instead
+Blood thinner,Citrus fruit,Affects drug metabolism enzymes,Choose non-citrus fruits
+Ulcer medicine,High-fat food,Slows medicine absorption,"Eat light, low-fat meals"
+Antifungal,Alcohol,Can increase drowsiness or damage liver with medicines,Avoid alcohol; drink water instead
+Vitamin supplement,Pickles,High salt and vinegar may irritate stomach or kidneys,Use fresh salad instead
+Anxiety medicine,Milk,Calcium reduces absorption of some medicines,Drink milk 2 hrs after medicine
+Diabetes medicine,Grapefruit,Blocks CYP3A4 enzyme and changes medicine levels,Eat oranges or apples instead
+Heart medicine,Soy,May reduce absorption of thyroid and hormone medicines,Eat soy few hours after medicine
+Cough syrup,Chocolate,Contains caffeine and tyramine; may trigger side effects,Eat in small amounts or skip
+Stomach medicine,Chocolate,Contains caffeine and tyramine; may trigger side effects,Eat in small amounts or skip
+Antacid,Coffee,Caffeine may raise BP and cause jitteriness,Limit to 1 cup or switch to decaf
+Ulcer medicine,Garlic,May thin blood too much with blood thinners,Use small amounts only
+Iron supplement,Tea,Tannins reduce absorption of iron and other drugs,Drink tea 1 hr after medicine
+Arthritis medicine,Salt,Too much salt increases blood pressure or kidney load,Use herbs or lemon for flavor
+Vitamin supplement,Salt,Too much salt increases blood pressure or kidney load,Use herbs or lemon for flavor
+Calcium tablet,Green tea,Affects blood thinner action due to vitamin K,Use herbal tea instead
+Arthritis medicine,Garlic,May thin blood too much with blood thinners,Use small amounts only
+Antibiotic,Green tea,Affects blood thinner action due to vitamin K,Use herbal tea instead
+Calcium tablet,Garlic,May thin blood too much with blood thinners,Use small amounts only
+Fever medicine,Caffeine,May increase heart rate or anxiety with medicines,Limit coffee; drink water or herbal tea
+Ulcer medicine,Milk,Calcium reduces absorption of some medicines,Drink milk 2 hrs after medicine
+Cholesterol medicine,Fried food,High fat slows absorption and strains liver,Use boiled or grilled foods
+Sleep medicine,Grapefruit,Blocks CYP3A4 enzyme and changes medicine levels,Eat oranges or apples instead
+Cold medicine,Caffeine,May increase heart rate or anxiety with medicines,Limit coffee; drink water or herbal tea
+Calcium tablet,Salt,Too much salt increases blood pressure or kidney load,Use herbs or lemon for flavor
+Thyroid medicine,Soy,May reduce absorption of thyroid and hormone medicines,Eat soy few hours after medicine
+Cold medicine,Fried food,High fat slows absorption and strains liver,Use boiled or grilled foods
+Liver medicine,Caffeine,May increase heart rate or anxiety with medicines,Limit coffee; drink water or herbal tea
+Antifungal,Citrus fruit,Affects drug metabolism enzymes,Choose non-citrus fruits
+Kidney medicine,Grapefruit,Blocks CYP3A4 enzyme and changes medicine levels,Eat oranges or apples instead
+Cholesterol medicine,Caffeine,May increase heart rate or anxiety with medicines,Limit coffee; drink water or herbal tea
+Cholesterol medicine,Tea,Tannins reduce absorption of iron and other drugs,Drink tea 1 hr after medicine
+Antibiotic,Soy,May reduce absorption of thyroid and hormone medicines,Eat soy few hours after medicine
+Ulcer medicine,Garlic,May thin blood too much with blood thinners,Use small amounts only
+Heart medicine,Citrus fruit,Affects drug metabolism enzymes,Choose non-citrus fruits
+Hormone tablet,Caffeine,May increase heart rate or anxiety with medicines,Limit coffee; drink water or herbal tea
+Ulcer medicine,Spinach,Vitamin K affects blood thinner effect,Try carrots or beans instead
+Blood pressure medicine,High-fat food,Slows medicine absorption,"Eat light, low-fat meals"
+Anxiety medicine,Grapefruit,Blocks CYP3A4 enzyme and changes medicine levels,Eat oranges or apples instead
+Ulcer medicine,High-fat food,Slows medicine absorption,"Eat light, low-fat meals"
+Liver medicine,Salt,Too much salt increases blood pressure or kidney load,Use herbs or lemon for flavor
+Cough syrup,Coffee,Caffeine may raise BP and cause jitteriness,Limit to 1 cup or switch to decaf
+Sleep medicine,Salt,Too much salt increases blood pressure or kidney load,Use herbs or lemon for flavor
+Arthritis medicine,Fried food,High fat slows absorption and strains liver,Use boiled or grilled foods
+Antidepressant,High-fat food,Slows medicine absorption,"Eat light, low-fat meals"
+Antifungal,Milk,Calcium reduces absorption of some medicines,Drink milk 2 hrs after medicine
+Hormone tablet,Caffeine,May increase heart rate or anxiety with medicines,Limit coffee; drink water or herbal tea
+Antiviral,Red wine,Contains alcohol and histamine; risky with many medicines,Use non-alcoholic drinks
+Vitamin supplement,Green tea,Affects blood thinner action due to vitamin K,Use herbal tea instead
+Migraine medicine,Citrus fruit,Affects drug metabolism enzymes,Choose non-citrus fruits
+Antidepressant,Milk,Calcium reduces absorption of some medicines,Drink milk 2 hrs after medicine
+Antifungal,Tea,Tannins reduce absorption of iron and other drugs,Drink tea 1 hr after medicine
+Hormone tablet,Green tea,Affects blood thinner action due to vitamin K,Use herbal tea instead
+Asthma inhaler,Banana,High potassium may affect heart/kidney drugs,Try apple or pear instead
+Heart medicine,Grapefruit,Blocks CYP3A4 enzyme and changes medicine levels,Eat oranges or apples instead
+Stomach medicine,Fried food,High fat slows absorption and strains liver,Use boiled or grilled foods
+Calcium tablet,Fried food,High fat slows absorption and strains liver,Use boiled or grilled foods
+TB medicine,Tea,Tannins reduce absorption of iron and other drugs,Drink tea 1 hr after medicine
+Kidney medicine,Tea,Tannins reduce absorption of iron and other drugs,Drink tea 1 hr after medicine
+Allergy medicine,Coffee,Caffeine may raise BP and cause jitteriness,Limit to 1 cup or switch to decaf
+Calcium tablet,Coffee,Caffeine may raise BP and cause jitteriness,Limit to 1 cup or switch to decaf
+Cough syrup,Caffeine,May increase heart rate or anxiety with medicines,Limit coffee; drink water or herbal tea
+Liver medicine,Soy,May reduce absorption of thyroid and hormone medicines,Eat soy few hours after medicine
+Antiviral,Cheese,Contains tyramine; may raise blood pressure with some drugs,Use fresh cheese in moderation
+Calcium tablet,Alcohol,Can increase drowsiness or damage liver with medicines,Avoid alcohol; drink water instead
+Calcium tablet,Citrus fruit,Affects drug metabolism enzymes,Choose non-citrus fruits
+Hormone tablet,Green tea,Affects blood thinner action due to vitamin K,Use herbal tea instead
+Antifungal,Milk,Calcium reduces absorption of some medicines,Drink milk 2 hrs after medicine
+TB medicine,Chocolate,Contains caffeine and tyramine; may trigger side effects,Eat in small amounts or skip
+Heart medicine,Tea,Tannins reduce absorption of iron and other drugs,Drink tea 1 hr after medicine
+Blood pressure medicine,Tea,Tannins reduce absorption of iron and other drugs,Drink tea 1 hr after medicine
+Antiviral,Onion,Can increase stomach irritation with ulcer medicines,Use in moderation
+Migraine medicine,Salt,Too much salt increases blood pressure or kidney load,Use herbs or lemon for flavor
+Cholesterol medicine,Salt,Too much salt increases blood pressure or kidney load,Use herbs or lemon for flavor
+Allergy medicine,Coffee,Caffeine may raise BP and cause jitteriness,Limit to 1 cup or switch to decaf
+Arthritis medicine,Grapefruit,Blocks CYP3A4 enzyme and changes medicine levels,Eat oranges or apples instead
+Thyroid medicine,Grapefruit,Blocks CYP3A4 enzyme and changes medicine levels,Eat oranges or apples instead
+Fever medicine,Milk,Calcium reduces absorption of some medicines,Drink milk 2 hrs after medicine
+Antidepressant,Tea,Tannins reduce absorption of iron and other drugs,Drink tea 1 hr after medicine
+TB medicine,Citrus fruit,Affects drug metabolism enzymes,Choose non-citrus fruits
+Allergy medicine,Red wine,Contains alcohol and histamine; risky with many medicines,Use non-alcoholic drinks
+Kidney medicine,Banana,High potassium may affect heart/kidney drugs,Try apple or pear instead
+Antibiotic,Salt,Too much salt increases blood pressure or kidney load,Use herbs or lemon for flavor
+Cough syrup,High-fat food,Slows medicine absorption,"Eat light, low-fat meals"
+Thyroid medicine,Caffeine,May increase heart rate or anxiety with medicines,Limit coffee; drink water or herbal tea
+Blood thinner,Banana,High potassium may affect heart/kidney drugs,Try apple or pear instead
+Antiviral,Pickles,High salt and vinegar may irritate stomach or kidneys,Use fresh salad instead
+Arthritis medicine,Coffee,Caffeine may raise BP and cause jitteriness,Limit to 1 cup or switch to decaf
+Vitamin supplement,Coffee,Caffeine may raise BP and cause jitteriness,Limit to 1 cup or switch to decaf
+TB medicine,Coffee,Caffeine may raise BP and cause jitteriness,Limit to 1 cup or switch to decaf
+Sleep medicine,Salt,Too much salt increases blood pressure or kidney load,Use herbs or lemon for flavor
+Antiviral,Coffee,Caffeine may raise BP and cause jitteriness,Limit to 1 cup or switch to decaf
+Antacid,Salt,Too much salt increases blood pressure or kidney load,Use herbs or lemon for flavor
+Stomach medicine,Green tea,Affects blood thinner action due to vitamin K,Use herbal tea instead
+Allergy medicine,Grapefruit,Blocks CYP3A4 enzyme and changes medicine levels,Eat oranges or apples instead
+Stomach medicine,Onion,Can increase stomach irritation with ulcer medicines,Use in moderation
+Fever medicine,Grapefruit,Blocks CYP3A4 enzyme and changes medicine levels,Eat oranges or apples instead
+Anxiety medicine,Pickles,High salt and vinegar may irritate stomach or kidneys,Use fresh salad instead
+Asthma inhaler,Spinach,Vitamin K affects blood thinner effect,Try carrots or beans instead
+Arthritis medicine,Soy,May reduce absorption of thyroid and hormone medicines,Eat soy few hours after medicine
+Calcium tablet,Coffee,Caffeine may raise BP and cause jitteriness,Limit to 1 cup or switch to decaf
+Cough syrup,Alcohol,Can increase drowsiness or damage liver with medicines,Avoid alcohol; drink water instead
+Fever medicine,Soy,May reduce absorption of thyroid and hormone medicines,Eat soy few hours after medicine
+Liver medicine,Fried food,High fat slows absorption and strains liver,Use boiled or grilled foods
+Kidney medicine,Chocolate,Contains caffeine and tyramine; may trigger side effects,Eat in small amounts or skip
+Iron supplement,Alcohol,Can increase drowsiness or damage liver with medicines,Avoid alcohol; drink water instead
+Arthritis medicine,High-fat food,Slows medicine absorption,"Eat light, low-fat meals"
+Anxiety medicine,Salt,Too much salt increases blood pressure or kidney load,Use herbs or lemon for flavor
+Migraine medicine,Coffee,Caffeine may raise BP and cause jitteriness,Limit to 1 cup or switch to decaf
+Stomach medicine,Green tea,Affects blood thinner action due to vitamin K,Use herbal tea instead
+Allergy medicine,Red wine,Contains alcohol and histamine; risky with many medicines,Use non-alcoholic drinks
+Heart medicine,Milk,Calcium reduces absorption of some medicines,Drink milk 2 hrs after medicine
+Painkiller,Banana,High potassium may affect heart/kidney drugs,Try apple or pear instead
+Sleep medicine,Citrus fruit,Affects drug metabolism enzymes,Choose non-citrus fruits
+Fever medicine,Cheese,Contains tyramine; may raise blood pressure with some drugs,Use fresh cheese in moderation
+Calcium tablet,Onion,Can increase stomach irritation with ulcer medicines,Use in moderation
+Antacid,Green tea,Affects blood thinner action due to vitamin K,Use herbal tea instead
+Cough syrup,Coffee,Caffeine may raise BP and cause jitteriness,Limit to 1 cup or switch to decaf
+Thyroid medicine,High-fat food,Slows medicine absorption,"Eat light, low-fat meals"
+Blood thinner,Onion,Can increase stomach irritation with ulcer medicines,Use in moderation
+Allergy medicine,Soy,May reduce absorption of thyroid and hormone medicines,Eat soy few hours after medicine
+Stomach medicine,Alcohol,Can increase drowsiness or damage liver with medicines,Avoid alcohol; drink water instead
+Blood pressure medicine,Green tea,Affects blood thinner action due to vitamin K,Use herbal tea instead
+Migraine medicine,Caffeine,May increase heart rate or anxiety with medicines,Limit coffee; drink water or herbal tea
+Ulcer medicine,Pickles,High salt and vinegar may irritate stomach or kidneys,Use fresh salad instead
+Cholesterol medicine,Red wine,Contains alcohol and histamine; risky with many medicines,Use non-alcoholic drinks
+Hormone tablet,Cheese,Contains tyramine; may raise blood pressure with some drugs,Use fresh cheese in moderation
+Cholesterol medicine,Onion,Can increase stomach irritation with ulcer medicines,Use in moderation
+Diabetes medicine,Cheese,Contains tyramine; may raise blood pressure with some drugs,Use fresh cheese in moderation
+Liver medicine,Fried food,High fat slows absorption and strains liver,Use boiled or grilled foods
+Stomach medicine,Salt,Too much salt increases blood pressure or kidney load,Use herbs or lemon for flavor
+Calcium tablet,Coffee,Caffeine may raise BP and cause jitteriness,Limit to 1 cup or switch to decaf
+Liver medicine,Fried food,High fat slows absorption and strains liver,Use boiled or grilled foods
+Antidepressant,Chocolate,Contains caffeine and tyramine; may trigger side effects,Eat in small amounts or skip
+Thyroid medicine,Soy,May reduce absorption of thyroid and hormone medicines,Eat soy few hours after medicine
+Diabetes medicine,Red wine,Contains alcohol and histamine; risky with many medicines,Use non-alcoholic drinks
+Calcium tablet,Red wine,Contains alcohol and histamine; risky with many medicines,Use non-alcoholic drinks
+Blood pressure medicine,Grapefruit,Blocks CYP3A4 enzyme and changes medicine levels,Eat oranges or apples instead
+Cold medicine,Green tea,Affects blood thinner action due to vitamin K,Use herbal tea instead
+Cough syrup,Spinach,Vitamin K affects blood thinner effect,Try carrots or beans instead
+Cough syrup,Green tea,Affects blood thinner action due to vitamin K,Use herbal tea instead
+Antifungal,Coffee,Caffeine may raise BP and cause jitteriness,Limit to 1 cup or switch to decaf
+Cold medicine,Red wine,Contains alcohol and histamine; risky with many medicines,Use non-alcoholic drinks
+Antacid,Green tea,Affects blood thinner action due to vitamin K,Use herbal tea instead
+Asthma inhaler,Onion,Can increase stomach irritation with ulcer medicines,Use in moderation
+Antifungal,Soy,May reduce absorption of thyroid and hormone medicines,Eat soy few hours after medicine
+Diabetes medicine,Caffeine,May increase heart rate or anxiety with medicines,Limit coffee; drink water or herbal tea
+Heart medicine,Chocolate,Contains caffeine and tyramine; may trigger side effects,Eat in small amounts or skip
+Blood pressure medicine,Garlic,May thin blood too much with blood thinners,Use small amounts only
+Sleep medicine,Green tea,Affects blood thinner action due to vitamin K,Use herbal tea instead
+Antiviral,Alcohol,Can increase drowsiness or damage liver with medicines,Avoid alcohol; drink water instead
+Calcium tablet,Chocolate,Contains caffeine and tyramine; may trigger side effects,Eat in small amounts or skip
+Allergy medicine,Pickles,High salt and vinegar may irritate stomach or kidneys,Use fresh salad instead
+Vitamin supplement,Spinach,Vitamin K affects blood thinner effect,Try carrots or beans instead
+Kidney medicine,Green tea,Affects blood thinner action due to vitamin K,Use herbal tea instead
+Antidepressant,Spinach,Vitamin K affects blood thinner effect,Try carrots or beans instead
+Cough syrup,Garlic,May thin blood too much with blood thinners,Use small amounts only
+Thyroid medicine,Coffee,Caffeine may raise BP and cause jitteriness,Limit to 1 cup or switch to decaf
+Calcium tablet,Pickles,High salt and vinegar may irritate stomach or kidneys,Use fresh salad instead
+Fever medicine,High-fat food,Slows medicine absorption,"Eat light, low-fat meals"
+Antidepressant,Milk,Calcium reduces absorption of some medicines,Drink milk 2 hrs after medicine
+Stomach medicine,Grapefruit,Blocks CYP3A4 enzyme and changes medicine levels,Eat oranges or apples instead
+Sleep medicine,Milk,Calcium reduces absorption of some medicines,Drink milk 2 hrs after medicine
+Sleep medicine,Grapefruit,Blocks CYP3A4 enzyme and changes medicine levels,Eat oranges or apples instead
+Antiviral,Milk,Calcium reduces absorption of some medicines,Drink milk 2 hrs after medicine
+Diabetes medicine,Milk,Calcium reduces absorption of some medicines,Drink milk 2 hrs after medicine
+Liver medicine,Alcohol,Can increase drowsiness or damage liver with medicines,Avoid alcohol; drink water instead
+Antidepressant,Salt,Too much salt increases blood pressure or kidney load,Use herbs or lemon for flavor
+Fever medicine,Grapefruit,Blocks CYP3A4 enzyme and changes medicine levels,Eat oranges or apples instead
+Painkiller,Spinach,Vitamin K affects blood thinner effect,Try carrots or beans instead
+Iron supplement,Salt,Too much salt increases blood pressure or kidney load,Use herbs or lemon for flavor
+Antibiotic,Soy,May reduce absorption of thyroid and hormone medicines,Eat soy few hours after medicine
+Diabetes medicine,Tea,Tannins reduce absorption of iron and other drugs,Drink tea 1 hr after medicine
+Iron supplement,Pickles,High salt and vinegar may irritate stomach or kidneys,Use fresh salad instead
+Anxiety medicine,Grapefruit,Blocks CYP3A4 enzyme and changes medicine levels,Eat oranges or apples instead
+Blood thinner,Banana,High potassium may affect heart/kidney drugs,Try apple or pear instead
+Heart medicine,Salt,Too much salt increases blood pressure or kidney load,Use herbs or lemon for flavor
+Liver medicine,Pickles,High salt and vinegar may irritate stomach or kidneys,Use fresh salad instead
+Cough syrup,Grapefruit,Blocks CYP3A4 enzyme and changes medicine levels,Eat oranges or apples instead
+Arthritis medicine,Fried food,High fat slows absorption and strains liver,Use boiled or grilled foods
+Allergy medicine,Coffee,Caffeine may raise BP and cause jitteriness,Limit to 1 cup or switch to decaf
+Blood thinner,Onion,Can increase stomach irritation with ulcer medicines,Use in moderation
+Calcium tablet,Coffee,Caffeine may raise BP and cause jitteriness,Limit to 1 cup or switch to decaf
+Kidney medicine,Spinach,Vitamin K affects blood thinner effect,Try carrots or beans instead
+Painkiller,Chocolate,Contains caffeine and tyramine; may trigger side effects,Eat in small amounts or skip
+Diabetes medicine,Red wine,Contains alcohol and histamine; risky with many medicines,Use non-alcoholic drinks
+Calcium tablet,Garlic,May thin blood too much with blood thinners,Use small amounts only
+Cholesterol medicine,Citrus fruit,Affects drug metabolism enzymes,Choose non-citrus fruits
+statin,Grapefruit,"grapefruit blocks CYP3A4 enzyme, increasing statin levels in blood",Eat oranges or apples instead
+warfin,Spinach,"Spinach contains Vitamin K, reducing Warfarin s effect",Try carrots or beans instead
+Antacid,Citrus fruit,Citrus fruits reduce antacid effectiveness,Eat bananas or apples instead
+Antibiotic,Alcohol,Alcohol reduces antibiotic effectiveness and may cause nausea,Avoid alcohol; drink water instead
+metformin,Alcohol,Alcohol increases risk of lactic acidosis with Metformin,Avoid alcohol; drink water or herbal tea
+aspirin,Alcohol,Alcohol increases stomach bleeding risk with Aspirin,Avoid alcohol completely
+ibuprofen,Coffee,Both can irritate the stomach lining and cause ulcers,Drink water instead of coffee
+Antidepressant,Cheese,Cheese has tyramine that can cause dangerous blood pressure spikes.,Use low-tyramine foods like mozzarella or cream cheese
+antihistamine,Alcohol,Alcohol increases drowsiness from antihistamines.,Avoid alcohol during medication
+antihypertensive,Salt,High salt intake reduces blood pressure medicine effect,Reduce salt; eat fresh fruits instead
+Thyroid ,soy,Soy interferes with thyroid hormone absorption,Avoid soy-rich foods near medication time
+paracetamol,Alcohol,Alcohol increases liver damage risk with paracetamol,Avoid alcohol
+caffeine,Alcohol,Alcohol hides caffeine s stimulant effects; increases heart risk,Avoid mixing coffee and alcohol
+sleeping pill,Grapefruit,"Grapefruit slows metabolism, causing over-sedation",Avoid grapefruit; eat apples.
